@@ -200,7 +200,7 @@ document.getElementById('apply-form').addEventListener('submit', function (e) {
   new FormData(form).forEach(function (v, k) { data[k] = v; });
   data._subject = 'Futuristic Femmes Artist Application';
   data._template = 'table';
-  fetch('https://formsubmit.co/ajax/info@rocklanone.com', {
+  fetch('https://formsubmit.co/ajax/4f7504b691d62027ee70b66e1d933682', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
     body: JSON.stringify(data)
