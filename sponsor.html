@@ -52,7 +52,8 @@ a{color:inherit}
 .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand-logo{height:72px;width:auto;background:#000;border-radius:12px;padding:6px 10px;flex:0 0 auto}
+.brand-logo{height:110px;width:auto;background:#000;border-radius:12px;padding:6px 10px;flex:0 0 auto}
+@media(max-width:760px){.brand-logo{height:84px}}
 .brand-mark{width:42px;height:42px;border-radius:50%;background:var(--dark);color:#fdeed3;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:18px;letter-spacing:.02em;border:1px solid #3a2a1a;flex:0 0 auto}
 @media (prefers-color-scheme: dark){.brand-mark{background:#fdeed3;color:#14100d}}
 .brand-text{line-height:1.1}
