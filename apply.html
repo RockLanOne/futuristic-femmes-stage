@@ -52,6 +52,7 @@ a{color:inherit}
 .topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand-logo{height:72px;width:auto;background:#000;border-radius:12px;padding:6px 10px;flex:0 0 auto}
 .brand-mark{width:42px;height:42px;border-radius:50%;background:var(--dark);color:#fdeed3;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:18px;letter-spacing:.02em;border:1px solid #3a2a1a;flex:0 0 auto}
 @media (prefers-color-scheme: dark){.brand-mark{background:#fdeed3;color:#14100d}}
 .brand-text{line-height:1.1}
@@ -78,7 +79,7 @@ input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
 #form-error{display:none;background:#fdecea;color:#8c1d18;border:1px solid #f0b8b3;border-radius:12px;padding:13px 16px;margin-bottom:20px}
 #thank-you{display:none;text-align:center;padding:26px 10px}
 #thank-you h2{font-family:"Cormorant Garamond",serif;font-size:2rem;margin:0 0 12px}
-footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.95rem}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--muted);font-size:.95rem;text-align:center}
 footer strong{color:var(--ink)}
 .footer-logo{display:inline-block;background:#000;border-radius:14px;padding:8px 12px;margin-bottom:12px;line-height:0}
 .footer-logo img{height:96px;width:auto}
@@ -88,8 +89,7 @@ footer strong{color:var(--ink)}
 <header class="topbar">
   <div class="wrap topbar-inner">
     <a class="brand" href="index.html">
-      <span class="brand-mark">FF</span>
-      <span class="brand-text"><strong>Futuristic Femmes</strong><span>Futuristic Femmes Stage</span></span>
+      <img class="brand-logo" src="img/futuristic-femmes-logo.png" alt="Futuristic Femmes official logo">
     </a>
     <nav class="nav">
       <a href="index.html#about">The Stage</a>
@@ -189,7 +189,7 @@ footer strong{color:var(--ink)}
 
 <footer>
   <div class="wrap">
-    <span class="footer-logo"><img src="img/futuristic-femmes-logo.jpg" alt="Futuristic Femmes official logo"></span><br><strong>Futuristic Femmes Stage</strong> &nbsp;•&nbsp; An official SXSW stage<br>Founded and curated by Tavia MD. Marketing and co-curation by RockLan One Marketing Agency.
+    <span class="footer-logo"><img src="img/futuristic-femmes-logo.png" alt="Futuristic Femmes official logo"></span><br><strong>Futuristic Femmes Stage</strong> &nbsp;•&nbsp; An official SXSW stage<br>Founded and curated by Tavia MD. Marketing and co-curation by RockLan One Marketing Agency.
   </div>
 </footer>
 
