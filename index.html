@@ -425,7 +425,7 @@ gtag('config', 'G-TCHCHXVJ75');
             <li><span><strong>10 VIP passes</strong></span></li>
             <li><span>Promotional materials distributed within the venue</span></li>
           </ul>
-          <a class="btn btn-primary" href="mailto:Tavia@TaviaMD.com?subject=Platinum%20Sponsorship%20Inquiry%2C%20Futuristic%20Femmes%20Stage%202027">Inquire About Platinum</a>
+          <a class="btn btn-primary" href="sponsor.html">Inquire About Platinum</a>
         </article>
 
         <article class="tier" role="listitem">
@@ -440,7 +440,7 @@ gtag('config', 'G-TCHCHXVJ75');
             <li><span><strong>7 VIP passes</strong></span></li>
             <li><span>Promotional materials distributed within the venue</span></li>
           </ul>
-          <a class="btn btn-secondary" href="mailto:Tavia@TaviaMD.com?subject=Silver%20Sponsorship%20Inquiry%2C%20Futuristic%20Femmes%20Stage%202027">Inquire About Silver</a>
+          <a class="btn btn-secondary" href="sponsor.html">Inquire About Silver</a>
         </article>
 
         <article class="tier" role="listitem">
@@ -453,7 +453,7 @@ gtag('config', 'G-TCHCHXVJ75');
             <li><span>Social media inclusion and mentions</span></li>
             <li><span><strong>One half page advertisement</strong> in RockLan One Magazine</span></li>
           </ul>
-          <a class="btn btn-secondary" href="mailto:Tavia@TaviaMD.com?subject=Bronze%20Sponsorship%20Inquiry%2C%20Futuristic%20Femmes%20Stage%202027">Inquire About Bronze</a>
+          <a class="btn btn-secondary" href="sponsor.html">Inquire About Bronze</a>
         </article>
       </div>
 
@@ -477,11 +477,8 @@ gtag('config', 'G-TCHCHXVJ75');
         </div>
         <div class="cta-box">
           <label>Sponsorship Inquiries</label>
-          <div class="email-row"><a href="mailto:Tavia@TaviaMD.com">Tavia@TaviaMD.com</a></div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
-            <button class="copy-btn" id="copyEmail" type="button">Copy Email</button>
-            <a class="btn btn-primary" style="min-height:40px;padding:9px 14px;font-size:13.5px" href="mailto:Tavia@TaviaMD.com?subject=Futuristic%20Femmes%20Stage%20Sponsorship%20Inquiry">Email Tavia MD</a>
-            <a class="btn btn-primary" style="min-height:40px;padding:9px 14px;font-size:13.5px" href="sponsor.html">Sponsorship Intake Form</a>
+            <a class="btn btn-primary" style="min-height:40px;padding:9px 14px;font-size:13.5px" href="sponsor.html">Partner with Us</a>
           </div>
           <p style="font-size:13px;margin-top:12px;opacity:.8">Founder and curator, Tavia MD. Marketing and co-curation, RockLan One Marketing Agency.</p>
         </div>
@@ -564,21 +561,6 @@ gtag('config', 'G-TCHCHXVJ75');
   }
   tick(); setInterval(tick,30000);
 
-  var btn=document.getElementById("copyEmail");
-  var toast=document.getElementById("toast");
-  btn.addEventListener("click",function(){
-    var email="Tavia@TaviaMD.com";
-    function show(){ toast.textContent="Email copied: "+email; toast.classList.add("show"); setTimeout(function(){toast.classList.remove("show")},2200); }
-    function fallback(){
-      var ta=document.createElement("textarea"); ta.value=email; ta.style.position="fixed"; ta.style.opacity="0";
-      document.body.appendChild(ta); ta.select();
-      try{ document.execCommand("copy"); show(); }catch(e){ toast.textContent=email; toast.classList.add("show"); setTimeout(function(){toast.classList.remove("show")},3000); }
-      document.body.removeChild(ta);
-    }
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(email).then(show).catch(fallback);
-    } else { fallback(); }
-  });
 })();
 </script>
 </body>

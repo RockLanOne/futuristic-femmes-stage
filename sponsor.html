@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sponsor the Stage | Futuristic Femmes Stage | SXSW 2027, Austin</title>
+<title>Partner With Us | Futuristic Femmes Stage | SXSW 2027, Austin</title>
 <meta name="description" content="Sponsor the Futuristic Femmes Stage, an all-female Hip-Hop and R&B showcase, Wednesday, March 17, 2027 at Wanderlust Wine Co. (Downtown), Austin, Texas, during SXSW week. Platinum $15,000, Silver $10,000, Bronze $5,000, and custom partnerships.">
 <link rel="canonical" href="https://futuristicfemmes.com/sponsor.html">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Futuristic Femmes Stage">
-<meta property="og:title" content="Sponsor the Stage | Futuristic Femmes Stage">
+<meta property="og:title" content="Partner With Us | Futuristic Femmes Stage">
 <meta property="og:description" content="Sponsorship intake is open for the Futuristic Femmes Stage, Wednesday, March 17, 2027, Wanderlust Wine Co. (Downtown), Austin, Texas. Platinum, Silver, Bronze, and custom partnerships.">
 <meta property="og:url" content="https://futuristicfemmes.com/sponsor.html">
 <meta property="og:image" content="https://futuristicfemmes.com/futuristic-femmes-og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sponsor the Stage | Futuristic Femmes Stage">
+<meta name="twitter:title" content="Partner With Us | Futuristic Femmes Stage">
 <meta name="twitter:description" content="Sponsorship intake is open for the Futuristic Femmes Stage, Wednesday, March 17, 2027, Austin, Texas.">
 <meta name="twitter:image" content="https://futuristicfemmes.com/futuristic-femmes-og-image.jpg">
 <link rel="icon" href="futuristic-femmes-og-image.jpg">
@@ -72,6 +72,14 @@ label{display:block;font-weight:700;font-size:.95rem;margin-bottom:7px}
 label .req{color:var(--accent)}
 input[type="text"],input[type="email"],input[type="tel"],input[type="url"],textarea,select{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:var(--surface2);color:var(--ink);font:inherit;font-size:1rem}
 textarea{min-height:130px;resize:vertical}
+.flabel{display:block;font-weight:700;font-size:.95rem;margin-bottom:7px}
+.flabel .req{color:var(--accent)}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.pill{position:relative;display:inline-block}
+.pill input{position:absolute;opacity:0;inset:0;cursor:pointer;margin:0}
+.pill span{display:inline-block;padding:11px 18px;border:1px solid var(--line);border-radius:999px;background:var(--surface2);font-weight:600;cursor:pointer}
+.pill input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pill input:focus-visible+span{outline:2px solid var(--accent);outline-offset:1px}
 input:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
 .btn{display:inline-block;background:var(--ink);color:var(--bg);border:none;border-radius:999px;padding:15px 34px;font:inherit;font-weight:700;font-size:1rem;cursor:pointer;min-height:44px}
 .btn:hover{opacity:.88}
@@ -90,9 +98,12 @@ footer strong{color:var(--ink)}
       <span class="brand-text"><strong>Futuristic Femmes</strong><span>Futuristic Femmes Stage</span></span>
     </a>
     <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="index.html#apply">About the Stage</a>
-      <a class="cta" href="apply.html">Apply to Perform</a>
+      <a href="index.html#about">The Stage</a>
+      <a href="index.html#legacy">Legacy</a>
+      <a href="index.html#team">Organizers</a>
+      <a href="index.html#sponsor">Sponsorship</a>
+      <a href="apply.html">Apply to Perform</a>
+      <a class="cta" href="sponsor.html">Partner With Us</a>
     </nav>
   </div>
 </header>
@@ -101,8 +112,8 @@ footer strong{color:var(--ink)}
   <div class="wrap">
     <div class="hero">
       <div class="kicker">Futuristic Femmes Stage</div>
-      <h1>Sponsorship Intake</h1>
-      <p class="lede">Partnership intake is open for the Futuristic Femmes Stage, an all-female Hip-Hop and R&amp;B showcase, Wednesday, March 17, 2027, 8:00 PM to 2:00 AM at Wanderlust Wine Co. (Downtown), Austin, Texas, during SXSW week. Tiers: Platinum $15,000, Silver $10,000, Bronze $5,000, with custom activations available. Tell us about your brand and what you want to build with the stage, and the team will follow up with the partnership details.</p>
+      <h1>Partner With Us</h1>
+      <p class="lede">Tell us about your brand and what you want to build with the stage, and the team will follow up with the partnership details.</p>
     </div>
 
     <div class="form-card">
@@ -121,35 +132,42 @@ footer strong{color:var(--ink)}
           <input type="email" id="f-email" name="Email Address" required>
         </div>
         <div class="field">
-          <label for="f-phone">Phone Number</label>
-          <input type="tel" id="f-phone" name="Phone Number">
+          <label for="f-phone">Phone Number <span class="req">*</span></label>
+          <input type="tel" id="f-phone" name="Phone Number" required>
         </div>
         <div class="field">
-          <label for="f-website">Website</label>
-          <input type="url" id="f-website" name="Website">
+          <label for="f-website">Website <span class="req">*</span></label>
+          <input type="url" id="f-website" name="Website" required>
         </div>
         <div class="field">
-          <label for="f-tier">Sponsorship Tier <span class="req">*</span></label>
-          <select id="f-tier" name="Sponsorship Tier" required>
-            <option value="">Select a tier</option>
-            <option>Platinum, $15,000</option>
-            <option>Silver, $10,000</option>
-            <option>Bronze, $5,000</option>
-            <option>Custom Partnership</option>
-            <option>Not Sure Yet</option>
-          </select>
+          <label for="f-instagram">Instagram <span class="req">*</span></label>
+          <input type="text" id="f-instagram" name="Instagram" required>
         </div>
         <div class="field">
-          <label for="f-goals">What Is Your Brand Promoting, and What Are Your Goals for the Stage?</label>
-          <textarea id="f-goals" name="Brand Goals"></textarea>
+          <label for="f-location">Location (City, State) <span class="req">*</span></label>
+          <input type="text" id="f-location" name="Location" required>
         </div>
         <div class="field">
-          <label for="f-hear">How Did You Hear About Futuristic Femmes?</label>
-          <input type="text" id="f-hear" name="How Did You Hear About Futuristic Femmes">
+          <span class="flabel">Sponsorship Tier <span class="req">*</span></span>
+          <div class="pills">
+            <label class="pill"><input type="radio" name="Sponsorship Tier" value="Platinum, $15,000" required><span>Platinum $15,000</span></label>
+            <label class="pill"><input type="radio" name="Sponsorship Tier" value="Silver, $10,000"><span>Silver $10,000</span></label>
+            <label class="pill"><input type="radio" name="Sponsorship Tier" value="Bronze, $5,000"><span>Bronze $5,000</span></label>
+            <label class="pill"><input type="radio" name="Sponsorship Tier" value="Custom Partnership"><span>Custom Partnership</span></label>
+            <label class="pill"><input type="radio" name="Sponsorship Tier" value="Not Sure Yet"><span>Not Sure Yet</span></label>
+          </div>
         </div>
         <div class="field">
-          <label for="f-notes">Anything Else We Should Know?</label>
-          <textarea id="f-notes" name="Additional Notes"></textarea>
+          <label for="f-goals">What Is Your Brand Promoting, and What Are Your Goals for the Stage? <span class="req">*</span></label>
+          <textarea id="f-goals" name="Brand Goals" required></textarea>
+        </div>
+        <div class="field">
+          <label for="f-hear">How Did You Hear About Futuristic Femmes? <span class="req">*</span></label>
+          <input type="text" id="f-hear" name="How Did You Hear About Futuristic Femmes" required>
+        </div>
+        <div class="field">
+          <label for="f-notes">Anything Else We Should Know? <span class="req">*</span></label>
+          <textarea id="f-notes" name="Additional Notes" required></textarea>
         </div>
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <button class="btn" type="submit" id="submit-btn">Submit Sponsorship Inquiry</button>
