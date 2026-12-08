@@ -173,6 +173,7 @@ footer strong{color:var(--ink)}
           <textarea id="f-notes" name="Additional Notes" required></textarea>
         </div>
         <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="cf-turnstile" data-sitekey="0x4AAAAAAGmgC8GQ9H78-NOM" style="margin:16px 0"></div>
         <button class="btn" type="submit" id="submit-btn">Submit Sponsorship Inquiry</button>
       </form>
       <div id="thank-you">
@@ -232,5 +233,6 @@ document.getElementById('sponsor-form').addEventListener('submit', function (e) 
   });
 });
 </script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
 </html>
