@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>
+(function(){var routes={"#home":"/","#lineup":"/lineup","#experience":"/experience","#info":"/info","#partners":"/partners","#artist":"/lineup"};var dest=routes[location.hash];if(dest){location.replace(dest);}})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
@@ -58,7 +61,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 .mainnav{display:flex;gap:2px;margin:0 auto;flex-wrap:wrap;justify-content:center}
 .mainnav a,.mainnav button{background:none;border:0;color:var(--ink);text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:10px 12px;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
 .mainnav a:hover,.mainnav button:hover{color:var(--sun)}
-.mainnav button[aria-current="page"]{color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+.mainnav a[aria-current="page"]{color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
 .head-actions{display:flex;gap:10px;flex:0 0 auto;align-items:center}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:16px;padding:12px 20px;border:1px solid transparent;cursor:pointer;min-height:48px;background:none;color:var(--ink);white-space:nowrap;max-width:100%}
 .btn-accent{background:var(--accent);color:var(--accent-ink)}
@@ -74,8 +77,8 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 /* mobile nav row */
 .mobilenav{display:none;border-top:1px solid var(--line)}
 .mobilenav .row{display:flex;flex-wrap:wrap}
-.mobilenav button{background:none;border:0;color:var(--ink);font-size:11.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:12px 14px;cursor:pointer;min-height:44px;white-space:nowrap}
-.mobilenav button[aria-current="page"]{color:var(--accent)}
+.mobilenav button,.mobilenav a{background:none;border:0;color:var(--ink);font-size:11.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:12px 14px;cursor:pointer;min-height:44px;white-space:nowrap;text-decoration:none}
+.mobilenav a[aria-current="page"]{color:var(--accent)}
 @media(max-width:1020px){.mobilenav{display:block}}
 
 /* ---------- views ---------- */
@@ -147,7 +150,7 @@ section.block{padding:72px 0;border-bottom:1px solid var(--line)}
 .artist-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
 @media(max-width:960px){.artist-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.artist-grid{grid-template-columns:1fr}}
-.artist-card{background:var(--bg2);border:0;padding:0;text-align:left;cursor:pointer;color:var(--ink);display:block;width:100%}
+.artist-card{background:var(--bg2);border:0;padding:0;text-align:left;cursor:pointer;color:var(--ink);display:block;width:100%;text-decoration:none}
 .artist-card .ph{display:block;position:relative;overflow:hidden;aspect-ratio:4/5;background:#241209}
 .artist-card .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(.3) sepia(.32) saturate(1.15) contrast(1.06);transition:transform .5s ease,filter .5s ease}
 .artist-card:hover .ph img,.artist-card:focus-visible .ph img{transform:scale(1.045);filter:grayscale(0) sepia(.12) saturate(1.2) contrast(1.05)}
@@ -332,8 +335,8 @@ footer{padding:52px 0 120px;background:#080302}
 .foot-logo{width:min(300px,70vw);background:#000;border:1px solid var(--line);padding:10px 14px;margin-bottom:22px}
 .foot-grid{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
 .foot-grid nav{display:flex;gap:4px;flex-wrap:wrap}
-.foot-grid nav button{background:none;border:0;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:10px;cursor:pointer;min-height:44px}
-.foot-grid nav button:hover{color:var(--sun)}
+.foot-grid nav a,.foot-grid nav button{background:none;border:0;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:10px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
+.foot-grid nav a:hover,.foot-grid nav button:hover{color:var(--sun)}
 .foot-meta{color:var(--faint);font-size:13px;max-width:520px}
 .foot-meta strong{color:var(--ink)}
 .foot-meta a{color:var(--sun)}
@@ -375,28 +378,28 @@ gtag('config', 'G-TCHCHXVJ75');
 
 <header class="topbar">
   <div class="wrap topbar-inner">
-    <a class="brand" href="#" data-nav="home" aria-label="Futuristic Femmes — home">
+    <a class="brand" href="/" aria-label="Futuristic Femmes, home">
       <img src="img/futuristic-femmes-logo-orange-web.png" alt="Futuristic Femmes logo" width="760" height="447" />
       <span class="brand-word"><span class="script">Futuristic Femmes</span><span class="brand-tag">All Female Showcase</span></span>
     </a>
     <nav class="mainnav" aria-label="Primary">
-      <button type="button" data-nav="lineup" aria-current="false">Lineup</button>
-      <button type="button" data-nav="experience" aria-current="false">The Experience</button>
-      <button type="button" data-nav="info" aria-current="false">Event Info</button>
-      <button type="button" data-nav="partners" aria-current="false">Partners</button>
+      <a href="/lineup" aria-current="false">Lineup</a>
+      <a href="/experience" aria-current="false">The Experience</a>
+      <a href="/info" aria-current="false">Event Info</a>
+      <a href="/partners" aria-current="false">Partners</a>
     </nav>
     <div class="head-actions">
-      <a class="btn btn-outline btn-sm" href="https://www.futuristicfemmes.com/apply" target="_blank" rel="noopener">Apply to Perform</a>
-      <button class="btn btn-accent btn-sm" type="button" data-goto-tickets>Get Tickets →</button>
+      <a class="btn btn-outline btn-sm" href="apply.html" target="_blank" rel="noopener">Apply to Perform</a>
+      <a class="btn btn-accent btn-sm" href="#tickets">Get Tickets →</a>
     </div>
   </div>
   <nav class="mobilenav" aria-label="Primary mobile">
     <div class="row">
-      <button type="button" data-nav="home">Home</button>
-      <button type="button" data-nav="lineup">Lineup</button>
-      <button type="button" data-nav="experience">The Experience</button>
-      <button type="button" data-nav="info">Event Info</button>
-      <button type="button" data-nav="partners">Partners</button>
+      <a href="/" aria-current="page">Home</a>
+      <a href="/lineup">Lineup</a>
+      <a href="/experience">The Experience</a>
+      <a href="/info">Event Info</a>
+      <a href="/partners">Partners</a>
     </div>
   </nav>
 </header>
@@ -421,10 +424,10 @@ gtag('config', 'G-TCHCHXVJ75');
         <span>Lineup TBA</span>
       </div>
       <div class="hero-ctas">
-        <button class="btn btn-accent" type="button" data-goto-tickets>Get Tickets →</button>
-        <button class="btn btn-outline" type="button" data-nav="lineup">Explore the Lineup ↓</button>
+        <a class="btn btn-accent" href="#tickets">Get Tickets →</a>
+        <a class="btn btn-outline" href="/lineup">Explore the Lineup ↓</a>
       </div>
-      <p class="hero-note">Format mockup in the Winter Fest layout. Live site: <a href="https://www.futuristicfemmes.com/" target="_blank" rel="noopener">FuturisticFemmes.com</a> · Founded and curated by <strong style="color:var(--ink)">Tavia MD</strong>, marketing and co-curation by <strong style="color:var(--ink)">RockLan One Marketing Agency</strong>.</p>
+      <p class="hero-note">Live site: <a href="/">FuturisticFemmes.com</a> · Founded and curated by <strong style="color:var(--ink)">Tavia MD</strong>, marketing and co-curation by <strong style="color:var(--ink)">RockLan One Marketing Agency</strong>.</p>
     </div>
   </section>
 
@@ -435,20 +438,20 @@ gtag('config', 'G-TCHCHXVJ75');
       <div>
         <div class="label label-accent">The Reveal</div>
         <h2>The 2027 Lineup<br />Is Coming.</h2>
-        <p>The bill is being built now. Past editions of this stage have featured <strong>Omeretta, Stunna Girl, Tokyo Jetz, Renni Rucci and Lola Brooke</strong> — the 2027 names land here first, the moment they are confirmed. Until then: <strong>more artists to be announced.</strong></p>
+        <p>The bill is being built now. Past editions of this stage have featured <strong>Omeretta, Stunna Girl, Tokyo Jetz, Renni Rucci and Lola Brooke</strong>, the 2027 names land here first, the moment they are confirmed. Until then: <strong>more artists to be announced.</strong></p>
         <div class="hero-ctas">
-          <button class="btn btn-sun" type="button" data-nav="lineup">See the Legacy Lineup</button>
-          <a class="btn btn-outline" href="https://www.futuristicfemmes.com/apply" target="_blank" rel="noopener">Apply to Perform</a>
+          <a class="btn btn-sun" href="/lineup">See the Legacy Lineup</a>
+          <a class="btn btn-outline" href="apply.html" target="_blank" rel="noopener">Apply to Perform</a>
         </div>
       </div>
       <div class="count-card" role="timer" aria-label="Countdown to Futuristic Femmes, March 17, 2027, 8 PM Central">
         <div class="label">Futuristic Femmes In</div>
         <p class="count-title">March 17 · 8 PM · Nivel Austin</p>
         <div class="count-grid">
-          <div class="count-cell"><b data-cd="d">—</b><small>Days</small></div>
-          <div class="count-cell"><b data-cd="h">—</b><small>Hours</small></div>
-          <div class="count-cell"><b data-cd="m">—</b><small>Minutes</small></div>
-          <div class="count-cell"><b data-cd="s">—</b><small>Seconds</small></div>
+          <div class="count-cell"><b data-cd="d">–</b><small>Days</small></div>
+          <div class="count-cell"><b data-cd="h">–</b><small>Hours</small></div>
+          <div class="count-cell"><b data-cd="m">–</b><small>Minutes</small></div>
+          <div class="count-cell"><b data-cd="s">–</b><small>Seconds</small></div>
         </div>
         <div class="count-foot"><span>Wednesday Night</span><b>SXSW Week · Austin</b></div>
       </div>
@@ -459,10 +462,10 @@ gtag('config', 'G-TCHCHXVJ75');
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-num">01 — Lineup</div>
+          <div class="sec-num">01, Lineup</div>
           <h2>The Lineup</h2>
         </div>
-        <p>Built in tiers, the Winter Fest way: a headline stage still to be announced, over the legacy top tier that built this stage. <strong>Full lineup page →</strong> use the Lineup tab.</p>
+        <p>Built in tiers: a headline stage still to be announced, over the legacy top tier that built this stage. <strong>Full lineup page →</strong> use the Lineup tab.</p>
       </div>
       <div class="tier-head">
         <h3>Headline Stage</h3><span class="tagline">the night belongs to her</span><span class="meta">2027 · To Be Announced</span>
@@ -473,11 +476,11 @@ gtag('config', 'G-TCHCHXVJ75');
         <div class="tba-card"><span class="label">Headliner 03</span><div class="big">To Be<br />Announced</div><p>Headliners Names Will Be Released Starting January 2027.</p></div>
       </div>
       <div class="tier-head">
-        <h3>Legacy — Top Tier</h3><span class="tagline">past featured performers</span><span class="meta">Previous Editions</span>
+        <h3>Legacy, Top Tier</h3><span class="tagline">past featured performers</span><span class="meta">Previous Editions</span>
       </div>
       <div class="artist-grid" id="homeLegacyGrid"></div>
       <div class="host-strip">Founded &amp; Curated by <span>Tavia MD</span> ✱ More Artists To Be Announced</div>
-      <div class="lineup-note"><strong>2027 lineup to be announced.</strong> The performers shown are past featured performers from earlier editions of Futuristic Femmes — they show the caliber and culture the stage has built. No 2027 performers are confirmed yet.</div>
+      <div class="lineup-note"><strong>2027 lineup to be announced.</strong> The performers shown are past featured performers from earlier editions of Futuristic Femmes, they show the caliber and culture the stage has built. No 2027 performers are confirmed yet.</div>
     </div>
   </section>
 
@@ -485,10 +488,10 @@ gtag('config', 'G-TCHCHXVJ75');
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-num">02 — Tickets</div>
+          <div class="sec-num">02, Tickets</div>
           <h2>On Sale Soon</h2>
         </div>
-        <p>Three ways in, priced when ticketing is announced — the same <strong>PRICE TBA</strong> treatment Winter Fest runs until its on-sale. Watch <a href="https://www.futuristicfemmes.com/" target="_blank" rel="noopener" style="color:var(--sun);font-weight:700">FuturisticFemmes.com</a> for the drop.</p>
+        <p>Three ways in, priced when ticketing is announced, shown as <strong>PRICE TBA</strong> until the on-sale. Watch <a href="/" style="color:var(--sun);font-weight:700">FuturisticFemmes.com</a> for the drop.</p>
       </div>
       <div class="ticket-grid">
         <article class="ticket">
@@ -496,21 +499,21 @@ gtag('config', 'G-TCHCHXVJ75');
           <h3>General Admission</h3>
           <div class="price">Price TBA</div>
           <p>Entry to the Futuristic Femmes Stage at Nivel Austin, Wednesday, March 17, 2027, 8 PM to 2 AM. Full night of performances on the main floor.</p>
-          <button class="btn btn-outline" type="button" data-goto-info>Ticket Details →</button>
+          <a class="btn btn-outline" href="/info">Ticket Details →</a>
         </article>
         <article class="ticket featured">
           <div class="t-num">Tier 02</div>
           <h3>VIP Experience</h3>
           <div class="price">Price TBA</div>
-          <p>Elevated access for the night. Inclusions are announced with the ticket drop — sponsor tiers already carry 7 to 10 VIP passes per package.</p>
-          <button class="btn btn-accent" type="button" data-goto-info>Ticket Details →</button>
+          <p>Elevated access for the night. Inclusions are announced with the ticket drop, sponsor tiers already carry 7 to 10 VIP passes per package.</p>
+          <a class="btn btn-accent" href="/info">Ticket Details →</a>
         </article>
         <article class="ticket">
           <div class="t-num">Tier 03</div>
           <h3>Premium Packages</h3>
           <div class="price">Price TBA</div>
           <p>Premium and group packages for brands, teams and tables. Details to be announced with ticketing; partnership packages live in the Partners section.</p>
-          <button class="btn btn-outline" type="button" data-nav="partners">See Partners →</button>
+          <a class="btn btn-outline" href="/partners">See Partners →</a>
         </article>
       </div>
     </div>
@@ -520,10 +523,10 @@ gtag('config', 'G-TCHCHXVJ75');
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-num">03 — Event Info</div>
+          <div class="sec-num">03, Event Info</div>
           <h2>The Details</h2>
         </div>
-        <p>One night, downtown Austin, in the middle of SXSW week. Doors and age policy publish with the ticket announcement — marked <strong>TBA</strong> until then.</p>
+        <p>One night, downtown Austin, in the middle of SXSW week. Doors and age policy publish with the ticket announcement, marked <strong>TBA</strong> until then.</p>
       </div>
       <div class="detail-grid">
         <div class="detail"><div class="k">Date</div><div class="v">Wed, Mar 17, 2027</div><div class="s">SXSW week, Austin</div></div>
@@ -535,10 +538,10 @@ gtag('config', 'G-TCHCHXVJ75');
       </div>
       <div class="count-card" style="margin-top:1px;border-top:0" role="timer" aria-label="Countdown to March 17, 2027">
         <div class="count-grid">
-          <div class="count-cell"><b data-cd="d">—</b><small>Days</small></div>
-          <div class="count-cell"><b data-cd="h">—</b><small>Hours</small></div>
-          <div class="count-cell"><b data-cd="m">—</b><small>Minutes</small></div>
-          <div class="count-cell"><b data-cd="s">—</b><small>Seconds</small></div>
+          <div class="count-cell"><b data-cd="d">–</b><small>Days</small></div>
+          <div class="count-cell"><b data-cd="h">–</b><small>Hours</small></div>
+          <div class="count-cell"><b data-cd="m">–</b><small>Minutes</small></div>
+          <div class="count-cell"><b data-cd="s">–</b><small>Seconds</small></div>
         </div>
         <div class="count-foot"><span>Until the Femmes take the stage</span><b>Mar 17 · 2027</b></div>
       </div>
@@ -549,7 +552,7 @@ gtag('config', 'G-TCHCHXVJ75');
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-num">04 — The Experience</div>
+          <div class="sec-num">04, The Experience</div>
           <h2>Austin. All Femme.</h2>
         </div>
         <p>An official SXSW stage built to put women at the center of the conversation during the biggest week in music.</p>
@@ -558,9 +561,9 @@ gtag('config', 'G-TCHCHXVJ75');
         <div class="exp-copy">
           <div class="label">The Stage</div>
           <h3>One Night.<br />Every Voice Hers.</h3>
-          <p>Futuristic Femmes was created as a <strong>live discovery platform and a cultural moment</strong> — a room where artists, fans, media and brands meet on the same night, on the same stage.</p>
+          <p>Futuristic Femmes was created as a <strong>live discovery platform and a cultural moment</strong>, a room where artists, fans, media and brands meet on the same night, on the same stage.</p>
           <p>For 2027, <strong>Tavia MD and RockLan One collaborate on artist curation</strong>, with RockLan One as marketing partner from the first announcement through the recap: press, social, stage signage and storytelling under one identity.</p>
-          <button class="btn btn-sun" type="button" data-nav="experience" style="margin-top:8px">The Full Experience →</button>
+          <a class="btn btn-sun" href="/experience" style="margin-top:8px">The Full Experience →</a>
         </div>
         <figure class="exp-img" style="margin:0">
           <img src="img/futuristic-femmes-cover-art-orange-web.jpg" alt="Futuristic Femmes official SXSW 2027 artwork, desert highway at sunset" loading="lazy" />
@@ -580,10 +583,10 @@ gtag('config', 'G-TCHCHXVJ75');
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <div class="sec-num">05 — Partners</div>
+          <div class="sec-num">05, Partners</div>
           <h2>The Partners Behind the Stage</h2>
         </div>
-        <p>Three partnership levels — <strong>Platinum $15,000 · Silver $10,000 · Bronze $5,000</strong> — plus custom activations. Logo rows fill as sponsors sign.</p>
+        <p>Three partnership levels, <strong>Platinum $15,000 · Silver $10,000 · Bronze $5,000</strong>, plus custom activations. Logo rows fill as sponsors sign.</p>
       </div>
       <div class="logo-rows">
         <div class="logo-row"><div class="lr-k">Platinum Partner</div><div class="lr-v"><span class="logo-slot">To Be Announced</span></div></div>
@@ -591,7 +594,7 @@ gtag('config', 'G-TCHCHXVJ75');
         <div class="logo-row"><div class="lr-k">Bronze Partners</div><div class="lr-v"><span class="logo-slot">To Be Announced</span></div></div>
       </div>
       <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
-        <button class="btn btn-accent" type="button" data-nav="partners">Partner With Futuristic Femmes →</button>
+        <a class="btn btn-accent" href="/partners">Partner With Futuristic Femmes →</a>
         <span style="color:var(--muted);font-size:14px">Presented by <strong style="color:var(--ink)">Tavia MD</strong> · Marketing &amp; co-curation by <strong style="color:var(--ink)">RockLan One Marketing Agency</strong></span>
       </div>
     </div>
@@ -600,421 +603,45 @@ gtag('config', 'G-TCHCHXVJ75');
   <section class="apply-band" aria-label="Apply to perform">
     <div class="wrap apply-grid">
       <div>
-        <span class="mock-tag">Kept from FuturisticFemmes.com — Winter Fest has no intake</span>
+        
         <h2>Your Name Could<br />Be on This Page.</h2>
         <p>Artist applications are open for March 17, 2027 at Nivel Austin. Every application is reviewed by the Futuristic Femmes curation team, and selected artists are contacted directly. Artists cover their own travel, local transportation and lodging.</p>
       </div>
       <div style="display:grid;gap:12px">
-        <a class="btn btn-accent" href="https://www.futuristicfemmes.com/apply" target="_blank" rel="noopener" style="width:100%">Start Your Application →</a>
-        <a class="btn btn-outline" href="https://www.futuristicfemmes.com/sponsor" target="_blank" rel="noopener" style="width:100%">Sponsor the Stage →</a>
+        <a class="btn btn-accent" href="apply.html" target="_blank" rel="noopener" style="width:100%">Start Your Application →</a>
+        <a class="btn btn-outline" href="sponsor.html" target="_blank" rel="noopener" style="width:100%">Sponsor the Stage →</a>
       </div>
     </div>
   </section>
-</div>
-
-<!-- ================= LINEUP ================= -->
-<div class="view" data-view="lineup">
-  <div class="wrap">
-    <div class="page-hero">
-      <div class="label label-accent">01 — Lineup</div>
-      <h1>The <span class="chrome-text">Lineup</span></h1>
-      <p>Tiered like Winter Fest: every legacy artist opens a full artist profile. The 2027 headline stage is <strong>to be announced</strong> — below it, the Legacy — Top Tier from past editions, with the audience each artist brought to this stage.</p>
-    </div>
-    <section class="block" style="border-bottom:0;padding-top:36px">
-      <div class="tier-head">
-        <h3>Headline Stage — 2027</h3><span class="tagline">the reveal is coming</span><span class="meta">8 PM – 2 AM · Nivel Austin</span>
-      </div>
-      <div class="tba-grid">
-        <div class="tba-card"><span class="label">Headliner 01</span><div class="big">To Be<br />Announced</div><p>Headliners Names Will Be Released Starting January 2027.</p></div>
-        <div class="tba-card"><span class="label">Headliner 02</span><div class="big">To Be<br />Announced</div><p>Headliners Names Will Be Released Starting January 2027.</p></div>
-        <div class="tba-card"><span class="label">Headliner 03</span><div class="big">To Be<br />Announced</div><p>Headliners Names Will Be Released Starting January 2027.</p></div>
-      </div>
-      <div class="host-strip">More Artists To Be Announced ✱ <span>Apply at FuturisticFemmes.com</span></div>
-
-      <div class="tier-head" style="margin-top:52px">
-        <h3>Legacy — Top Tier</h3><span class="tagline">past featured performers</span><span class="meta">Full Profiles →</span>
-      </div>
-      <div class="artist-grid" id="lineupTopGrid"></div>
-
-      <div class="lineup-note"><strong>About these names:</strong> every performer on this page is a past featured performer from earlier editions of Futuristic Femmes. Follower and listener figures are the combined audience figures published on FuturisticFemmes.com. The 2027 lineup will be announced separately.</div>
-    </section>
-  </div>
-  <section class="apply-band" aria-label="Apply to perform">
-    <div class="wrap apply-grid">
-      <div>
-        <div class="label">Open Intake</div>
-        <h2>Perform on<br />This Stage.</h2>
-        <p>Applications for March 17, 2027 are open now and reviewed by the curation team. Selected artists are contacted directly.</p>
-      </div>
-      <div><a class="btn btn-accent" href="https://www.futuristicfemmes.com/apply" target="_blank" rel="noopener" style="width:100%">Start Your Application →</a></div>
-    </div>
-  </section>
-</div>
-
-<!-- ================= EXPERIENCE ================= -->
-<div class="view" data-view="experience">
-  <div class="wrap">
-    <div class="page-hero">
-      <div class="label label-accent">04 — The Experience</div>
-      <h1>Austin. <span class="chrome-text">All Femme.</span></h1>
-      <p>An all-female Hip-Hop and R&amp;B showcase on an official SXSW stage — founded by <strong>Tavia MD</strong>, returning Wednesday, March 17, 2027, in the heart of downtown Austin.</p>
-    </div>
-    <section class="block" style="border-bottom:0;padding-top:36px">
-      <div class="exp-grid">
-        <figure class="exp-img" style="margin:0">
-          <img src="img/futuristic-femmes-cover-art-orange-web.jpg" alt="Futuristic Femmes official artwork, desert highway at sunset with SXSW 2027 road marking" loading="lazy" />
-          <figcaption>Official Artwork · SXSW 2027</figcaption>
-        </figure>
-        <div class="exp-copy">
-          <div class="label">Why This Stage Exists</div>
-          <h3>Built for Women.<br />Built to Last.</h3>
-          <p>Futuristic Femmes Stage was created to <strong>put women at the center of the conversation</strong> during one of the most important weeks in music. It is a live discovery platform, a cultural moment, and a room where artists, fans, media and brands meet on the same night.</p>
-          <p>For 2027, Tavia MD and RockLan One collaborate on artist curation, and RockLan One supports event promotion and coordinated content from the first announcement through the recap.</p>
-          <p style="font-size:14px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--sun);margin-top:6px">One identity. Every touchpoint.</p>
-        </div>
-      </div>
-      <div class="stat-row">
-        <div class="stat-cell"><b>5,000</b><span>Participants reported by TaviaMD in 2024, from a past edition</span></div>
-        <div class="stat-cell"><b>14</b><span>Past featured performers across previous editions</span></div>
-        <div class="stat-cell"><b>13.79<em>M</em></b><span>Combined Instagram followers, past performers</span></div>
-        <div class="stat-cell"><b>2.45<em>M</em></b><span>Combined Spotify monthly listeners, past performers</span></div>
-      </div>
-
-      <div class="sec-head" style="margin-top:64px">
-        <div>
-          <div class="sec-num">The Team</div>
-          <h2 style="font-size:clamp(32px,5vw,54px)">Behind the Stage</h2>
-        </div>
-        <p>Public relations, artist curation and entertainment marketing, through one partnership.</p>
-      </div>
-      <div class="people-grid">
-        <article class="person">
-          <div class="role">Founder &amp; Curator</div>
-          <h3>Tavia Mapp-Deterville</h3>
-          <p>Founder and CEO of <strong>TaviaMD Agency, established in 2005</strong>. Her experience spans music publicity, entertainment campaigns and brand communications.</p>
-          <p>Her credits include press work for <strong>Summer of Soul, Spiral and Time</strong>, and publicity for the <strong>ESSENCE Festival of Culture</strong>. As founder of Futuristic Femmes Stage, she brings that experience to a showcase dedicated to women in music.</p>
-          <div class="tags"><span class="tag">TaviaMD Agency · Est. 2005</span><span class="tag">Music Publicity</span><span class="tag">Entertainment Campaigns</span></div>
-        </article>
-        <article class="person">
-          <div class="role">Marketing Partner &amp; Co-Curator</div>
-          <h3>Greg “Rock” Glaze</h3>
-          <p><strong>RockLan One Marketing Agency</strong> is an agency working across event curation, entertainment marketing, publicity and media production, led by Greg “Rock” Glaze.</p>
-          <p>Its portfolio includes <strong>Collision Course Concert Series, Priority Playlist SoundStage, RL1 Radio and RockLan One Magazine</strong> — connecting live events with broadcast and editorial promotion.</p>
-          <div class="tags"><span class="tag">RockLan One Marketing Agency</span><span class="tag">RL1 Radio</span><span class="tag">RockLan One Magazine</span></div>
-        </article>
-      </div>
-
-      <div class="sec-head" style="margin-top:64px">
-        <div>
-          <div class="sec-num">On the Night</div>
-          <h2 style="font-size:clamp(32px,5vw,54px)">Ways to Be in the Room</h2>
-        </div>
-      </div>
-      <div class="why-grid">
-        <div class="why"><div class="n">01</div><h3>Custom Activations</h3><p>Create an on site experience around your brand, audience and campaign goals.</p></div>
-        <div class="why"><div class="n">02</div><h3>Branded Visibility</h3><p>Connect your identity to approved stage signage, event materials and digital assets.</p></div>
-        <div class="why"><div class="n">03</div><h3>Product Integration</h3><p>Introduce products through sampling, artist touchpoints and venue experiences.</p></div>
-      </div>
-      <div class="why-grid" style="border-top:0">
-        <div class="why"><div class="n">04</div><h3>Social &amp; Content</h3><p>Extend the event through campaign mentions, artist content and recap storytelling.</p></div>
-        <div class="why"><div class="n">05</div><h3>Press &amp; Media</h3><p>Press releases, media kits, interview backdrops and coordinated coverage, before and after the night.</p></div>
-        <div class="why"><div class="n">06</div><h3>The Performance</h3><p>Six hours, one stage, an all-female bill — 8 PM to 2 AM at Nivel Austin, downtown on 6th Street.</p></div>
-      </div>
-    </section>
-  </div>
-</div>
-
-<!-- ================= EVENT INFO ================= -->
-<div class="view" data-view="info">
-  <div class="wrap">
-    <div class="page-hero">
-      <div class="label label-accent">03 — Event Info</div>
-      <h1>The <span class="chrome-text">Details</span></h1>
-      <p>Everything confirmed for <strong>Wednesday, March 17, 2027</strong> — and everything still to be announced, marked honestly as TBA, the way Winter Fest marks its own open items.</p>
-    </div>
-    <section class="block" style="border-bottom:0;padding-top:36px">
-      <div class="detail-grid">
-        <div class="detail"><div class="k">Date</div><div class="v">Wed, Mar 17, 2027</div><div class="s">SXSW week, Austin</div></div>
-        <div class="detail"><div class="k">Show Time</div><div class="v">8 PM – 2 AM</div><div class="s">Central Time</div></div>
-        <div class="detail"><div class="k">Venue</div><div class="v">Nivel Austin</div><div class="s">Downtown, 6th Street</div></div>
-        <div class="detail"><div class="k">Location</div><div class="v">422 E 6th St</div><div class="s">Austin, TX 78701</div></div>
-        <div class="detail"><div class="k">Doors Open</div><div class="v">TBA</div><div class="s"><b>To be announced</b> with ticketing</div></div>
-        <div class="detail"><div class="k">Age Requirement</div><div class="v">TBA</div><div class="s"><b>To be announced</b> with ticketing</div></div>
-      </div>
-
-      <div class="venue-grid" style="margin-top:1px">
-        <div class="venue-cell">
-          <div class="label" style="margin-bottom:10px">The Venue</div>
-          <h3>Nivel Austin</h3>
-          <p><strong>422 E 6th St, Austin, TX 78701</strong> — downtown Austin, on the 6th Street corridor, in the middle of SXSW week foot traffic.</p>
-          <a class="btn btn-sun btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Nivel+Austin+422+E+6th+St+Austin+TX+78701" target="_blank" rel="noopener">Get Directions →</a>
-        </div>
-        <div class="venue-cell">
-          <div class="label" style="margin-bottom:10px">Getting There</div>
-          <h3>Downtown Austin</h3>
-          <ul>
-            <li><strong>On foot:</strong> Nivel sits on E 6th St, walkable from SXSW venues across downtown.</li>
-            <li><strong>Rideshare:</strong> use the 6th Street corridor drop-offs and expect SXSW week road closures nearby.</li>
-            <li><strong>Transit &amp; parking:</strong> downtown garages and CapMetro stops surround the venue — plan for festival-week crowds.</li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="count-card" style="margin-top:1px" role="timer" aria-label="Countdown to March 17, 2027">
-        <div class="label">Futuristic Femmes In</div>
-        <p class="count-title">March 17 · 8 PM · Nivel Austin</p>
-        <div class="count-grid">
-          <div class="count-cell"><b data-cd="d">—</b><small>Days</small></div>
-          <div class="count-cell"><b data-cd="h">—</b><small>Hours</small></div>
-          <div class="count-cell"><b data-cd="m">—</b><small>Minutes</small></div>
-          <div class="count-cell"><b data-cd="s">—</b><small>Seconds</small></div>
-        </div>
-      </div>
-
-      <div class="sec-head" style="margin-top:64px">
-        <div>
-          <div class="sec-num">Questions</div>
-          <h2 style="font-size:clamp(32px,5vw,54px)">FAQ</h2>
-        </div>
-      </div>
-      <div class="faq">
-        <details open>
-          <summary>When is Futuristic Femmes 2027?</summary>
-          <p><strong>Wednesday, March 17, 2027, 8:00 PM to 2:00 AM</strong>, during SXSW week, at Nivel Austin, 422 E 6th St, Austin, TX 78701.</p>
-        </details>
-        <details>
-          <summary>Who is performing in 2027?</summary>
-          <p>The 2027 lineup is <strong>to be announced</strong>. The names on this site are past featured performers from earlier editions, including Omeretta, Stunna Girl, Tokyo Jetz, Renni Rucci and Lola Brooke.</p>
-        </details>
-        <details>
-          <summary>What kind of music is it?</summary>
-          <p>An <strong>all-female Hip-Hop and R&amp;B showcase</strong> — live performances across the night, 8 PM to 2 AM.</p>
-        </details>
-        <details>
-          <summary>How do I get tickets?</summary>
-          <p>Ticketing has <strong>not been announced yet</strong>. Ticket tiers are published as PRICE TBA in this format; prices, sections and availability will be announced at FuturisticFemmes.com.</p>
-        </details>
-        <details>
-          <summary>What time do doors open, and what is the age policy?</summary>
-          <p>Both are <strong>to be announced</strong> with the ticket announcement. Nothing is published here until it is set.</p>
-        </details>
-        <details>
-          <summary>How do artists perform on this stage?</summary>
-          <p>Artist applications are open at <strong>FuturisticFemmes.com/apply</strong>. Every application is reviewed by the curation team; selected artists are contacted directly. Artists arrange and cover their own travel, local transportation and lodging.</p>
-        </details>
-        <details>
-          <summary>How do sponsorships work?</summary>
-          <p>Choose <strong>Platinum at $15,000, Silver at $10,000 or Bronze at $5,000</strong>, or ask about a custom activation. Email <a href="mailto:Tavia@TaviaMD.com" style="color:var(--sun);font-weight:700">Tavia@TaviaMD.com</a> with your objectives and preferred tier. Deliverables, placement and timing are confirmed in the final agreement.</p>
-        </details>
-        <details>
-          <summary>Who is behind the stage?</summary>
-          <p>Founded and curated by <strong>Tavia Mapp-Deterville of TaviaMD Agency</strong>. Marketing partner and co-curator is <strong>RockLan One Marketing Agency</strong>, led by Greg “Rock” Glaze.</p>
-        </details>
-      </div>
-    </section>
-  </div>
-</div>
-
-<!-- ================= PARTNERS ================= -->
-<div class="view" data-view="partners">
-  <div class="wrap">
-    <div class="page-hero">
-      <div class="label label-accent">05 — Partners</div>
-      <h1>Partner With <span class="chrome-text">Futuristic Femmes</span></h1>
-      <p>The sponsorship engine of the format: three reasons to partner, three priced tiers from the real Futuristic Femmes program, and one inquiry form.</p>
-    </div>
-    <section class="block" style="border-bottom:0;padding-top:36px">
-      <div class="sec-head">
-        <div>
-          <div class="sec-num">Why Partner</div>
-          <h2 style="font-size:clamp(32px,5vw,54px)">Why Partner With Futuristic Femmes?</h2>
-        </div>
-      </div>
-      <div class="why-grid">
-        <div class="why"><div class="n">01</div><h3>Massive Reach</h3><p>Past performers carry a combined <strong>13.79M Instagram followers</strong> and <strong>2.45M Spotify monthly listeners</strong> — and a past edition reported approximately <strong>5,000 participants</strong>.</p></div>
-        <div class="why"><div class="n">02</div><h3>Culture-First</h3><p>An official SXSW stage built by TaviaMD Agency (est. 2005) and RockLan One — press, radio and magazine under one roof.</p></div>
-        <div class="why"><div class="n">03</div><h3>Real Activation</h3><p>Custom activations, branded visibility, product integration and content — <strong>before, during and after</strong> the showcase, organized into a clear record of the partnership.</p></div>
-      </div>
-
-      <div class="sec-head" style="margin-top:64px">
-        <div>
-          <div class="sec-num">Opportunities</div>
-          <h2 style="font-size:clamp(32px,5vw,54px)">Partnership Opportunities</h2>
-        </div>
-        <p>Deliverables, placement and timing are confirmed in the final agreement. Custom partnerships are available beyond the three tiers.</p>
-      </div>
-      <div class="tier-grid">
-        <article class="ptier featured">
-          <div class="t-name">Tier 01 · Platinum</div>
-          <div class="t-price">$15,000</div>
-          <div class="t-sub">full campaign</div>
-          <ul>
-            <li><span><strong>Logo on approved stage signage, banners, campaign and promotional materials</strong></span></li>
-            <li><span>Promotion and customized recap via <strong>ThisIs50</strong></span></li>
-            <li><span><strong>Headliner video drop branding</strong> and social tagging</span></li>
-            <li><span>Social media campaign inclusion and mentions</span></li>
-            <li><span><strong>Custom RL1 Radio commercial</strong> with campaign airings</span></li>
-            <li><span><strong>Full two-page advertising spread</strong> in RockLan One Magazine</span></li>
-            <li><span><strong>10 VIP passes</strong></span></li>
-            <li><span>Promotional materials distributed within the venue</span></li>
-          </ul>
-          <button class="btn btn-accent" type="button" data-inquire="Platinum, $15,000">Get Started →</button>
-        </article>
-        <article class="ptier">
-          <div class="t-name">Tier 02 · Silver</div>
-          <div class="t-price">$10,000</div>
-          <div class="t-sub">brand participation</div>
-          <ul>
-            <li><span><strong>Logo on approved stage signage, banners, campaign and promotional materials</strong></span></li>
-            <li><span>Promotion and customized recap via <strong>ThisIs50</strong></span></li>
-            <li><span>Social media inclusion and mentions</span></li>
-            <li><span><strong>One full page advertisement</strong> in RockLan One Magazine</span></li>
-            <li><span><strong>7 VIP passes</strong></span></li>
-            <li><span>Promotional materials distributed within the venue</span></li>
-          </ul>
-          <button class="btn btn-outline" type="button" data-inquire="Silver, $10,000">Get Started →</button>
-        </article>
-        <article class="ptier">
-          <div class="t-name">Tier 03 · Bronze</div>
-          <div class="t-price">$5,000</div>
-          <div class="t-sub">promotional partnership</div>
-          <ul>
-            <li><span><strong>Logo on approved promotional materials</strong></span></li>
-            <li><span>Appearance in the <strong>ThisIs50 video recap</strong></span></li>
-            <li><span>Social media inclusion and mentions</span></li>
-            <li><span><strong>One half page advertisement</strong> in RockLan One Magazine</span></li>
-          </ul>
-          <button class="btn btn-outline" type="button" data-inquire="Bronze, $5,000">Get Started →</button>
-        </article>
-      </div>
-
-      <div class="sec-head" style="margin-top:64px">
-        <div>
-          <div class="sec-num">Current Partners</div>
-          <h2 style="font-size:clamp(32px,5vw,54px)">On the Wall</h2>
-        </div>
-      </div>
-      <div class="logo-rows">
-        <div class="logo-row"><div class="lr-k">Platinum Partner</div><div class="lr-v"><span class="logo-slot">To Be Announced</span></div></div>
-        <div class="logo-row"><div class="lr-k">Silver Partners</div><div class="lr-v"><span class="logo-slot">To Be Announced</span></div></div>
-        <div class="logo-row"><div class="lr-k">Bronze Partners</div><div class="lr-v"><span class="logo-slot">To Be Announced</span></div></div>
-      </div>
-      <p style="color:var(--muted);font-size:14px;margin-top:14px">Presented by <strong style="color:var(--ink)">The Tavia MD Agency</strong> · Marketing by <strong style="color:var(--ink)">RockLan One Marketing Agency</strong>. Sponsor logos publish here as partnerships are signed.</p>
-
-      <div class="sec-head" style="margin-top:64px" id="inquire">
-        <div>
-          <div class="sec-num">Inquire</div>
-          <h2 style="font-size:clamp(32px,5vw,54px)">Start the Conversation</h2>
-        </div>
-      </div>
-      <div class="form-wrap">
-        <div class="form-side">
-          <div class="label">Sponsorship Inquiries</div>
-          <h3>Tell Us About<br />Your Brand.</h3>
-          <p>For sponsorship, custom activations, branded visibility, product integration, and social and content partnerships for <strong>Wednesday, March 17, 2027 at Nivel Austin</strong>, contact Tavia MD directly — include your brand objectives and preferred tier.</p>
-          <p>Email: <a href="mailto:Tavia@TaviaMD.com" style="color:var(--sun);font-weight:700">Tavia@TaviaMD.com</a></p>
-          <a class="btn btn-sun" href="https://www.futuristicfemmes.com/sponsor" target="_blank" rel="noopener" style="margin-top:8px">Live Sponsor Form →</a>
-        </div>
-        <div class="form-body">
-          <div class="form-msg" id="sponsorMsg">This form is part of the format mockup and does not send. The live sponsor inquiry runs at <a href="https://www.futuristicfemmes.com/sponsor" target="_blank" rel="noopener">FuturisticFemmes.com/sponsor</a> — or email <a href="mailto:Tavia@TaviaMD.com">Tavia@TaviaMD.com</a>.</div>
-          <form id="sponsorForm" novalidate>
-            <div class="field">
-              <label for="sf-name">Your Name <span class="req">*</span></label>
-              <input type="text" id="sf-name" name="name" required autocomplete="name" />
-            </div>
-            <div class="field">
-              <label for="sf-email">Email <span class="req">*</span></label>
-              <input type="email" id="sf-email" name="email" required autocomplete="email" />
-            </div>
-            <div class="field">
-              <label for="sf-company">Company / Brand <span class="req">*</span></label>
-              <input type="text" id="sf-company" name="company" required autocomplete="organization" />
-            </div>
-            <div class="field">
-              <label for="sf-tier">Partnership Tier</label>
-              <select id="sf-tier" name="tier">
-                <option>Platinum, $15,000</option>
-                <option>Silver, $10,000</option>
-                <option>Bronze, $5,000</option>
-                <option>Custom Partnership</option>
-                <option>Not Sure Yet</option>
-              </select>
-            </div>
-            <div class="field">
-              <label>Partnership Interests</label>
-              <div class="checks">
-                <label><input type="checkbox" name="interest" value="Stage Signage &amp; Branding" /> Stage signage &amp; branding</label>
-                <label><input type="checkbox" name="interest" value="Experiential Activation" /> Experiential activation</label>
-                <label><input type="checkbox" name="interest" value="Product Integration" /> Product integration</label>
-                <label><input type="checkbox" name="interest" value="Media / Content" /> Media / content partnership</label>
-                <label><input type="checkbox" name="interest" value="VIP Hospitality" /> VIP hospitality</label>
-              </div>
-            </div>
-            <div class="field">
-              <label for="sf-msg">Message</label>
-              <textarea id="sf-msg" name="message" placeholder="Your brand objectives, audience and what you want to build with the stage."></textarea>
-            </div>
-            <button class="btn btn-accent" type="submit" style="width:100%">Send Inquiry →</button>
-          </form>
-        </div>
-      </div>
-    </section>
-  </div>
-</div>
-
-<!-- ================= ARTIST PROFILE ================= -->
-<div class="view" data-view="artist">
-  <div class="wrap">
-    <div class="page-hero" style="padding-bottom:0">
-      <button class="back-btn" type="button" data-nav="lineup">← Back to the Lineup</button>
-      <div class="profile-grid">
-        <div class="profile-img"><img id="pfImg" src="img/futuristic-femmes-performer-omeretta.jpg" alt="Portrait of a past featured performer at Futuristic Femmes" /></div>
-        <div class="profile-copy">
-          <div class="label label-accent" id="pfStage">Past Featured Performer</div>
-          <h1 class="chrome-text" id="pfName">Artist</h1>
-          <p id="pfBio"></p>
-          <div class="profile-stats">
-            <div class="ps"><b id="pfIg">—</b><span>Instagram Followers</span></div>
-            <div class="ps"><b id="pfSp">—</b><span>Spotify Monthly Listeners</span></div>
-          </div>
-          <p style="font-size:13.5px">Audience figures as published on FuturisticFemmes.com for past editions of the stage. The 2027 lineup is to be announced.</p>
-        </div>
-      </div>
-    </div>
-    <section class="block" style="border-bottom:0">
-      <div class="tier-head"><h3>More From Legacy — Top Tier</h3><span class="meta">Full Profiles →</span></div>
-      <div class="artist-grid" id="profileMoreGrid"></div>
-    </section>
-  </div>
 </div>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="foot-logo"><img src="img/futuristic-femmes-logo-orange-web.png" alt="Futuristic Femmes logo — Futuristic Femmes logo with ALL FEMALE SHOWCASE lettering" width="760" height="447" /></div>
+    <div class="foot-logo"><img src="img/futuristic-femmes-logo-orange-web.png" alt="Futuristic Femmes logo, Futuristic Femmes logo with ALL FEMALE SHOWCASE lettering" width="760" height="447" /></div>
     <div class="foot-grid">
       <div class="foot-meta">
         <strong>Futuristic Femmes Stage</strong> · An official SXSW stage<br />
         Wednesday, March 17, 2027 · 8 PM – 2 AM · Nivel Austin, 422 E 6th St, Austin, TX 78701<br />
         Founded and curated by Tavia MD. Marketing and co-curation by RockLan One Marketing Agency.<br />
-        Live site: <a href="https://www.futuristicfemmes.com/" target="_blank" rel="noopener">FuturisticFemmes.com</a> · Artists: <a href="https://www.futuristicfemmes.com/apply" target="_blank" rel="noopener">Apply to Perform</a> · Brands: <a href="https://www.futuristicfemmes.com/sponsor" target="_blank" rel="noopener">Partner With Us</a>
+        Live site: <a href="/">FuturisticFemmes.com</a> · Artists: <a href="apply.html" target="_blank" rel="noopener">Apply to Perform</a> · Brands: <a href="sponsor.html" target="_blank" rel="noopener">Partner With Us</a>
       </div>
       <nav aria-label="Footer">
-        <button type="button" data-nav="home">Home</button>
-        <button type="button" data-nav="lineup">Lineup</button>
-        <button type="button" data-nav="experience">Experience</button>
-        <button type="button" data-nav="info">Event Info</button>
-        <button type="button" data-nav="partners">Partners</button>
+        <a href="/" aria-current="page">Home</a>
+        <a href="/lineup">Lineup</a>
+        <a href="/experience">Experience</a>
+        <a href="/info">Event Info</a>
+        <a href="/partners">Partners</a>
       </nav>
     </div>
-    <p style="color:var(--faint);font-size:12.5px;margin-top:22px">Format mockup for FuturisticFemmes.com, modeled on the HOT 97 Winter Fest site format. Event facts, past performers, audience figures and sponsorship tiers are the real Futuristic Femmes program; the 2027 lineup, ticket prices, doors time and age policy are unpublished and shown as TBA.</p>
+    <p style="color:var(--faint);font-size:12.5px;margin-top:22px">Event facts, past performers, audience figures and sponsorship tiers are the real Futuristic Femmes program; the 2027 lineup, ticket prices, doors time and age policy are unpublished and shown as TBA.</p>
   </div>
 </footer>
 
 <div class="buybar" id="buybar" aria-hidden="true">
   <div class="wrap buybar-inner">
     <div class="bb-facts"><b>Futuristic Femmes · Mar 17, 2027</b><span>8 PM – 2 AM · Nivel Austin · Austin, TX · </span>Price TBA</div>
-    <button class="btn btn-accent btn-sm" type="button" data-goto-tickets>Get Tickets →</button>
+    <a class="btn btn-accent btn-sm" href="#tickets">Get Tickets →</a>
   </div>
 </div>
 
@@ -1028,8 +655,8 @@ gtag('config', 'G-TCHCHXVJ75');
         <h3 id="modalName">Artist</h3>
         <p id="modalBio"></p>
         <div class="profile-stats" style="margin:16px 0">
-          <div class="ps"><b id="modalIg">—</b><span>Instagram</span></div>
-          <div class="ps"><b id="modalSp">—</b><span>Spotify Monthly</span></div>
+          <div class="ps"><b id="modalIg">–</b><span>Instagram</span></div>
+          <div class="ps"><b id="modalSp">–</b><span>Spotify Monthly</span></div>
         </div>
       </div>
     </div>
@@ -1041,6 +668,7 @@ gtag('config', 'G-TCHCHXVJ75');
 <script>
 (function(){
   "use strict";
+  var PAGE="home";
   var performers=[
     {name:"Omeretta",img:"img/futuristic-femmes-performer-omeretta.jpg",ig:"1.8M",sp:"33.1K",tier:"top"},
     {name:"Stunna Girl",img:"img/futuristic-femmes-performer-stunna-girl.jpg",ig:"1.8M",sp:"1M",tier:"top"},
@@ -1057,13 +685,23 @@ gtag('config', 'G-TCHCHXVJ75');
     {name:"Only Heaven",img:"img/futuristic-femmes-performer-only-heaven.jpg",ig:"106.6K",sp:"253.7K",tier:"top"},
     {name:"Serena Smart",img:"img/futuristic-femmes-performer-serena-smart.jpg",ig:"101K",sp:"1.1K",tier:"top"}
   ];
+  function slugOf(p){
+    return p.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+  }
   function bio(p){
-    return p.name+" is confirmed as a past featured performer of the Futuristic Femmes Stage — part of the legacy top tier that built this platform across its earlier editions. She returns to this page when the 2027 lineup conversation opens.";
+    return p.name+" is confirmed as a past featured performer of the Futuristic Femmes Stage, part of the legacy top tier that built this platform across its earlier editions. She returns to this page when the 2027 lineup conversation opens.";
   }
   function card(p,mode){
-    var b=document.createElement("button");
-    b.type="button"; b.className="artist-card";
-    b.setAttribute("aria-label",p.name+", past featured performer — "+(mode==="profile"?"open profile":"open quick view"));
+    var b;
+    if(mode==="link"){
+      b=document.createElement("a");
+      b.href="/lineup#"+slugOf(p);
+    }else{
+      b=document.createElement("button");
+      b.type="button";
+    }
+    b.className="artist-card";
+    b.setAttribute("aria-label",p.name+", past featured performer, "+(mode==="profile"?"open profile":"open quick view"));
     b.innerHTML='<span class="ph"><img loading="lazy" alt=""><span class="stage-tag">'+"Legacy · Top Tier"+'</span></span>'+
       '<span class="info"><span class="name"></span>'+
       '<span class="stats"><span>IG <b></b></span><span>Spotify <b></b></span></span>'+
@@ -1072,69 +710,52 @@ gtag('config', 'G-TCHCHXVJ75');
     b.querySelector("img").alt="Portrait card for "+p.name+", past featured performer at Futuristic Femmes";
     b.querySelector(".name").textContent=p.name;
     var bs=b.querySelectorAll(".stats b"); bs[0].textContent=p.ig; bs[1].textContent=p.sp+" monthly";
-    b.addEventListener("click",function(){ if(mode==="profile"){openProfile(p);} else {openModal(p);} });
+    if(mode==="profile"){ b.addEventListener("click",function(){ openProfile(p); }); }
+    else if(mode==="modal"){ b.addEventListener("click",function(){ openModal(p); }); }
     return b;
   }
   function fill(id,list,mode){
     var g=document.getElementById(id); if(!g) return;
     list.forEach(function(p){ g.appendChild(card(p,mode)); });
   }
-  var top=performers.filter(function(p){return p.tier==="top";});
-  var bill=performers.filter(function(p){return p.tier==="bill";});
-  fill("homeLegacyGrid",performers,"profile");
+  fill("homeLegacyGrid",performers,"link");
   fill("lineupTopGrid",performers,"profile");
-  fill("profileMoreGrid",top.slice(0,3),"profile");
+  fill("profileMoreGrid",performers.slice(0,3),"profile");
 
-  /* ---------- view switching ---------- */
-  var views={};
-  document.querySelectorAll(".view").forEach(function(v){ views[v.getAttribute("data-view")]=v; });
-  var current="home";
-  function showView(name,skipScroll){
-    if(!views[name]) name="home";
-    Object.keys(views).forEach(function(k){ views[k].classList.toggle("active",k===name); });
-    current=name;
-    document.querySelectorAll("[data-nav]").forEach(function(el){
-      if(el.tagName==="BUTTON"){ el.setAttribute("aria-current", el.getAttribute("data-nav")===name ? "page":"false"); }
-    });
-    if(!skipScroll){ window.scrollTo({top:0,behavior:"instant" in window?"instant":"auto"}); }
-    try{ history.replaceState(null,"","#"+name); }catch(e){}
-  }
-  document.querySelectorAll("[data-nav]").forEach(function(el){
-    el.addEventListener("click",function(ev){
-      ev.preventDefault();
-      closeModal();
-      showView(el.getAttribute("data-nav"));
-    });
-  });
-  function gotoTickets(){
-    closeModal();
-    if(current!=="home"){ showView("home",true); }
-    setTimeout(function(){
-      var t=document.getElementById("tickets");
-      if(t){ t.scrollIntoView({behavior:"smooth",block:"start"}); }
-    },60);
-  }
-  document.querySelectorAll("[data-goto-tickets]").forEach(function(el){ el.addEventListener("click",gotoTickets); });
-  document.querySelectorAll("[data-goto-info]").forEach(function(el){ el.addEventListener("click",function(){ showView("info"); }); });
-
-  /* ---------- artist profile ---------- */
-  var currentArtist=null;
+  /* ---------- artist profile (lineup page) ---------- */
+  var lineupView=document.querySelector('[data-view="lineup"]');
+  var artistView=document.querySelector('[data-view="artist"]');
   function openProfile(p){
-    currentArtist=p;
+    if(!artistView) return;
     document.getElementById("pfImg").src=p.img;
     document.getElementById("pfImg").alt="Portrait of "+p.name+", past featured performer at Futuristic Femmes";
     document.getElementById("pfName").textContent=p.name;
-    document.getElementById("pfBio").innerHTML="";
     document.getElementById("pfBio").textContent=bio(p);
     document.getElementById("pfIg").textContent=p.ig;
     document.getElementById("pfSp").textContent=p.sp;
-    showView("artist");
+    if(lineupView){ lineupView.classList.remove("active"); }
+    artistView.classList.add("active");
+    window.scrollTo({top:0,behavior:"auto"});
+    try{ history.replaceState(null,"","#"+slugOf(p)); }catch(e){}
   }
+  function closeProfile(){
+    if(!artistView) return;
+    artistView.classList.remove("active");
+    if(lineupView){ lineupView.classList.add("active"); }
+    window.scrollTo({top:0,behavior:"auto"});
+    try{ history.replaceState(null,"",location.pathname); }catch(e){}
+  }
+  document.querySelectorAll("[data-back-lineup]").forEach(function(el){
+    el.addEventListener("click",function(){ closeProfile(); });
+  });
+
   var toastTimer=null;
   function toast(msg){
-    var t=document.getElementById("toast"); t.textContent=msg; t.classList.add("show");
+    var t=document.getElementById("toast"); if(!t) return;
+    t.textContent=msg; t.classList.add("show");
     clearTimeout(toastTimer); toastTimer=setTimeout(function(){ t.classList.remove("show"); },2600);
   }
+
   /* ---------- modal ---------- */
   var back=document.getElementById("modalBack");
   function openModal(p){
@@ -1147,9 +768,11 @@ gtag('config', 'G-TCHCHXVJ75');
     back.classList.add("open");
     document.getElementById("modalClose").focus();
   }
-  function closeModal(){ back.classList.remove("open"); }
-  document.getElementById("modalClose").addEventListener("click",closeModal);
-  back.addEventListener("click",function(e){ if(e.target===back) closeModal(); });
+  function closeModal(){ if(back){ back.classList.remove("open"); } }
+  if(back){
+    document.getElementById("modalClose").addEventListener("click",closeModal);
+    back.addEventListener("click",function(e){ if(e.target===back) closeModal(); });
+  }
   document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeModal(); });
 
   /* ---------- marquee ---------- */
@@ -1180,7 +803,7 @@ gtag('config', 'G-TCHCHXVJ75');
   /* ---------- buy bar ---------- */
   var buybar=document.getElementById("buybar");
   function onScroll(){
-    var show=window.scrollY>620 && current==="home";
+    var show=window.scrollY>620 && PAGE==="home";
     buybar.classList.toggle("show",show);
     buybar.setAttribute("aria-hidden",show?"false":"true");
   }
@@ -1190,11 +813,8 @@ gtag('config', 'G-TCHCHXVJ75');
   /* ---------- partners form ---------- */
   document.querySelectorAll("[data-inquire]").forEach(function(btn){
     btn.addEventListener("click",function(){
-      showView("partners",true);
-      setTimeout(function(){
-        var sel=document.getElementById("sf-tier"); if(sel) sel.value=btn.getAttribute("data-inquire");
-        var f=document.getElementById("inquire"); if(f) f.scrollIntoView({behavior:"smooth",block:"start"});
-      },60);
+      var sel=document.getElementById("sf-tier"); if(sel) sel.value=btn.getAttribute("data-inquire");
+      var f=document.getElementById("inquire"); if(f) f.scrollIntoView({behavior:"smooth",block:"start"});
     });
   });
   var form=document.getElementById("sponsorForm");
@@ -1207,9 +827,13 @@ gtag('config', 'G-TCHCHXVJ75');
     });
   }
 
-  /* ---------- deep link ---------- */
-  var hash=(location.hash||"").replace("#","");
-  if(hash&&views[hash]){ showView(hash,true); }
+  /* ---------- artist deep link (lineup page) ---------- */
+  if(PAGE==="lineup"){
+    var deepHash=(location.hash||"").replace("#","");
+    if(deepHash){
+      performers.forEach(function(p){ if(slugOf(p)===deepHash){ openProfile(p); } });
+    }
+  }
 })();
 </script>
 </body>

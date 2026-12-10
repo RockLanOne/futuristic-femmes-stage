@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="dark" />
+<link rel="icon" href="data:," />
+<title>Lineup | Futuristic Femmes Stage, SXSW 2027, Austin, Texas</title>
+<meta name="description" content="Futuristic Femmes Stage is a confirmed official SXSW stage returning to Austin, Texas on Wednesday, March 17, 2027, 8:00 PM to 2:00 AM at Nivel Austin, 422 E 6th St, Austin, TX 78701. An all female Hip-Hop and R&amp;B showcase founded by Tavia MD, with marketing and co-curation by RockLan One Marketing Agency.">
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#0c0605;
+  --bg2:#140a06;
+  --panel:#1a0f09;
+  --panel2:#221209;
+  --ink:#fff6ea;
+  --muted:#cdb198;
+  --faint:#9a7f66;
+  --line:rgba(255,205,160,.18);
+  --line-strong:rgba(255,205,160,.38);
+  --accent:#ff8a2a;
+  --accent-ink:#1c0d02;
+  --sun:#ff8a2a;
+  --sun-deep:#b84a12;
+  --chrome:linear-gradient(180deg,#ffffff 0%,#ffe9c9 38%,#ffb877 62%,#ff8a2a 82%,#ffe3bd 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+p{text-align:justify;text-justify:inter-word}
+.reveal p,.sec-head p,.page-hero p,.hero-note,.apply-band p,.faq details p,.form-side p,.exp-copy p,.person p,.venue-cell p,.ticket p,.why p,.tba-card p{max-width:none;width:100%}
+.sec-head{width:100%}.sec-head>div{flex:1 1 auto}.sec-head p{flex:1 1 100%}
+a{color:inherit}
+button,[role="button"],select,summary,input,textarea{font:inherit}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.75rem}
+.wrap{width:min(1240px,calc(100% - 40px));margin:0 auto}
+::selection{background:var(--accent);color:#1c0d02}
+
+/* ---------- type helpers ---------- */
+.cond{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+.script{font-family:"Archivo",system-ui,sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.14em}
+.chrome-text{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
+.label{font-size:11px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--sun)}
+.label-accent{color:var(--accent)}
+
+/* ---------- header ---------- */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(12,6,5,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-inner{display:flex;align-items:center;gap:20px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:0 0 auto}
+.brand img{height:52px;width:auto;background:#000;border:1px solid var(--line)}
+.brand-word{line-height:.95}
+.brand-word .script{display:block;font-size:17px;color:var(--ink);letter-spacing:.12em;line-height:1.1}
+.brand-word .brand-tag{display:block;font-size:9.5px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--accent);margin-top:3px}
+.mainnav{display:flex;gap:2px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.mainnav a,.mainnav button{background:none;border:0;color:var(--ink);text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:10px 12px;cursor:pointer;min-height:44px;display:inline-flex;align-items:center}
+.mainnav a:hover,.mainnav button:hover{color:var(--sun)}
+.mainnav a[aria-current="page"]{color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+.head-actions{display:flex;gap:10px;flex:0 0 auto;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-size:16px;padding:12px 20px;border:1px solid transparent;cursor:pointer;min-height:48px;background:none;color:var(--ink);white-space:nowrap;max-width:100%}
+.btn-accent{background:var(--accent);color:var(--accent-ink)}
+.btn-accent:hover{background:#ffa04d}
+.btn-outline{border-color:var(--line-strong);color:var(--ink)}
+.btn-outline:hover{border-color:var(--sun);color:var(--sun)}
+.btn-sun{background:var(--sun);color:#1c0d02}
+.btn-sun:hover{background:#ffa04d}
+.btn-sm{font-size:13.5px;padding:9px 14px;min-height:44px}
+@media(max-width:1020px){.mainnav{display:none}}
+@media(max-width:560px){.brand-word{display:none}.head-actions .btn-outline{display:none}.brand img{height:42px}.topbar-inner{gap:10px}.head-actions{gap:6px}.head-actions .btn{padding:10px 12px;font-size:13px;letter-spacing:.03em}}
+
+/* mobile nav row */
+.mobilenav{display:none;border-top:1px solid var(--line)}
+.mobilenav .row{display:flex;flex-wrap:wrap}
+.mobilenav button,.mobilenav a{background:none;border:0;color:var(--ink);font-size:11.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:12px 14px;cursor:pointer;min-height:44px;white-space:nowrap;text-decoration:none}
+.mobilenav a[aria-current="page"]{color:var(--accent)}
+@media(max-width:1020px){.mobilenav{display:block}}
+
+/* ---------- views ---------- */
+.view{display:none}
+.view.active{display:block;animation:viewin .35s ease both}
+@keyframes viewin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.view.active{animation:none}html{scroll-behavior:auto}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:min(92vh,880px);display:flex;align-items:flex-end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,6,5,.42) 0%,rgba(12,6,5,.08) 34%,rgba(12,6,5,.66) 68%,rgba(12,6,5,.96) 100%),linear-gradient(90deg,rgba(12,6,5,.72) 0%,rgba(12,6,5,0) 55%)}
+.hero-inner{position:relative;z-index:2;width:min(1240px,calc(100% - 40px));margin:0 auto;padding:120px 0 34px}
+.hero-kicker{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero-kicker .script{font-size:clamp(20px,3vw,32px);color:#ffd9ae;line-height:1.1}
+.hero h1{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.94;margin:14px 0 0;font-size:clamp(52px,9.2vw,124px);max-width:12ch}
+.hero h1 .line2{display:block}
+.hero-genre{margin:18px 0 0;font-size:13px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--ink)}
+.hero-genre b{color:var(--accent);font-weight:800}
+.fact-strip{display:flex;flex-wrap:wrap;gap:0;margin-top:22px;border:1px solid var(--line-strong);background:rgba(12,6,5,.72);backdrop-filter:blur(8px);width:fit-content;max-width:100%}
+.fact-strip span{padding:11px 16px;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;border-right:1px solid var(--line)}
+.fact-strip span:last-child{border-right:0}
+.fact-strip span.hot{color:var(--sun)}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-note{margin-top:16px;font-size:13px;color:var(--muted);max-width:none}
+.hero-note a{color:var(--sun);font-weight:700}
+@media(max-width:640px){.fact-strip span{padding:9px 11px;font-size:11px}.hero-inner{padding-top:90px}}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--accent);color:var(--accent-ink);overflow:hidden;border-bottom:1px solid var(--line)}
+.marquee-track{display:flex;width:max-content;white-space:nowrap;padding:10px 0;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:17px;letter-spacing:.05em;animation:marquee 36s linear infinite}
+.marquee-track span{padding:0 14px}
+.marquee-track i{font-style:normal;color:#fff}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.marquee-track{animation:none}}
+
+/* ---------- countdown ---------- */
+.reveal{padding:56px 0;border-bottom:1px solid var(--line);background:radial-gradient(900px 420px at 85% -10%,rgba(255,138,42,.16),transparent 60%),var(--bg2)}
+.reveal-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+@media(max-width:900px){.reveal-grid{grid-template-columns:1fr}}
+.reveal h2{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(36px,5.4vw,64px);line-height:.98;margin:10px 0 14px}
+.reveal p{color:var(--muted);font-size:16.5px;margin:0;max-width:none}
+.reveal p strong{color:var(--ink)}
+.count-card{border:1px solid var(--line-strong);background:var(--panel);padding:26px}
+.count-card .label{margin-bottom:6px}
+.count-title{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:21px;letter-spacing:.04em;margin:0 0 18px}
+.count-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.count-cell{background:var(--bg);padding:16px 8px 12px;text-align:center}
+.count-cell b{display:block;font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:clamp(30px,4.4vw,46px);line-height:1;color:var(--ink)}
+.count-cell small{font-size:10px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--sun)}
+.count-foot{margin-top:16px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.count-foot b{color:var(--accent)}
+
+/* ---------- sections ---------- */
+section.block{padding:72px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:34px;flex-wrap:wrap}
+.sec-num{font-size:12px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.sec-head h2{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(38px,6vw,72px);line-height:.96;margin:0}
+.sec-head p{color:var(--muted);max-width:none;margin:0;font-size:16px}
+.sec-head p strong{color:var(--ink)}
+
+/* ---------- lineup ---------- */
+.tier-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin:38px 0 18px}
+.tier-head:first-of-type{margin-top:0}
+.tier-head h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(24px,3.4vw,36px);margin:0}
+.tier-head .tagline{font-family:"Archivo",sans-serif;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--sun)}
+.tier-head .meta{margin-left:auto;font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--faint)}
+.artist-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:960px){.artist-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.artist-grid{grid-template-columns:1fr}}
+.artist-card{background:var(--bg2);border:0;padding:0;text-align:left;cursor:pointer;color:var(--ink);display:block;width:100%;text-decoration:none}
+.artist-card .ph{display:block;position:relative;overflow:hidden;aspect-ratio:4/5;background:#241209}
+.artist-card .ph img{width:100%;height:100%;object-fit:cover;filter:grayscale(.3) sepia(.32) saturate(1.15) contrast(1.06);transition:transform .5s ease,filter .5s ease}
+.artist-card:hover .ph img,.artist-card:focus-visible .ph img{transform:scale(1.045);filter:grayscale(0) sepia(.12) saturate(1.2) contrast(1.05)}
+.artist-card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,138,42,.12),transparent 42%,rgba(12,6,5,.55));mix-blend-mode:normal;pointer-events:none}
+.artist-card .ph .stage-tag{position:absolute;top:12px;left:12px;z-index:2;background:rgba(12,6,5,.82);border:1px solid var(--line-strong);padding:6px 10px;font-size:10.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--sun)}
+.artist-card .info{display:block;padding:16px 18px 18px}
+.artist-card .name{display:block;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:clamp(24px,2.6vw,32px);line-height:1;margin:0}
+.artist-card .stats{display:flex;gap:18px;margin-top:9px;font-size:12.5px;color:var(--muted);flex-wrap:wrap}
+.artist-card .stats b{color:var(--ink)}
+.artist-card .go{display:block;margin-top:12px;font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+.artist-card:hover .go{color:var(--sun)}
+.tba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:860px){.tba-grid{grid-template-columns:1fr}}
+.tba-card{background:var(--panel);padding:28px;min-height:210px;display:flex;flex-direction:column;justify-content:space-between;gap:18px}
+.tba-card .big{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:30px;line-height:1.02;color:transparent;-webkit-text-stroke:1.5px var(--line-strong)}
+.tba-card p{color:var(--muted);font-size:14.5px;margin:0}
+.tba-card .label{color:var(--accent)}
+.lineup-note{margin-top:22px;border:1px dashed var(--line-strong);padding:16px 18px;color:var(--muted);font-size:15px;background:rgba(255,138,42,.05)}
+.lineup-note strong{color:var(--ink)}
+.host-strip{margin-top:1px;border:1px solid var(--line);border-top:0;background:var(--bg2);padding:20px;text-align:center;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:clamp(20px,3vw,30px);letter-spacing:.03em}
+.host-strip span{color:var(--accent)}
+
+/* ---------- tickets ---------- */
+.ticket-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:900px){.ticket-grid{grid-template-columns:1fr}}
+.ticket{background:var(--bg2);padding:28px;display:flex;flex-direction:column;gap:14px;min-height:300px}
+.ticket .t-num{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--faint)}
+.ticket h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:30px;margin:0;line-height:1}
+.ticket .price{font-family:"Anton",Impact,sans-serif;font-size:20px;color:var(--sun);letter-spacing:.06em;text-transform:uppercase}
+.ticket p{color:var(--muted);margin:0;font-size:15px;flex:1}
+.ticket.featured{background:var(--panel2);box-shadow:inset 0 0 0 1px var(--accent)}
+.ticket.featured .price{color:var(--accent)}
+
+/* ---------- details grid ---------- */
+.detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:900px){.detail-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.detail-grid{grid-template-columns:1fr}}
+.detail{background:var(--bg2);padding:24px;min-height:132px}
+.detail .k{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--sun);margin-bottom:10px}
+.detail .v{font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:clamp(22px,2.6vw,30px);line-height:1.05}
+.detail .s{color:var(--muted);font-size:13.5px;margin-top:8px}
+.detail .s b{color:var(--accent);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:11.5px}
+
+/* ---------- experience ---------- */
+.exp-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border:1px solid var(--line)}
+@media(max-width:900px){.exp-grid{grid-template-columns:1fr}}
+.exp-copy{background:var(--bg2);padding:36px}
+.exp-copy h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,4vw,46px);line-height:1;margin:10px 0 16px}
+.exp-copy p{color:var(--muted);font-size:16.5px;margin:0 0 14px}
+.exp-copy p strong{color:var(--ink)}
+.exp-img{position:relative;min-height:340px}
+.exp-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.exp-img figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,transparent,rgba(12,6,5,.9));padding:44px 20px 16px;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--ink)}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-top:0}
+@media(max-width:900px){.stat-row{grid-template-columns:repeat(2,1fr)}}
+.stat-cell{background:var(--panel);padding:22px}
+.stat-cell b{display:block;font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:clamp(30px,3.6vw,44px);line-height:1;color:var(--ink)}
+.stat-cell b em{font-style:normal;color:var(--accent)}
+.stat-cell span{display:block;margin-top:8px;font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.people-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin-top:1px}
+@media(max-width:860px){.people-grid{grid-template-columns:1fr}}
+.person{background:var(--bg2);padding:30px}
+.person .role{font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+.person h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:28px;margin:0 0 12px;line-height:1}
+.person p{color:var(--muted);margin:0 0 12px;font-size:15.5px}
+.person p strong{color:var(--ink)}
+.person .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.person .tag{border:1px solid var(--line-strong);padding:7px 11px;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- partners ---------- */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:900px){.why-grid{grid-template-columns:1fr}}
+.why{background:var(--bg2);padding:28px}
+.why .n{font-family:"Anton",Impact,sans-serif;font-size:34px;color:transparent;-webkit-text-stroke:1.5px var(--sun)}
+.why h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:23px;margin:12px 0 8px}
+.why p{color:var(--muted);margin:0;font-size:15px}
+.why p strong{color:var(--ink)}
+.tier-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:960px){.tier-grid{grid-template-columns:1fr}}
+.ptier{background:var(--bg2);padding:30px;display:flex;flex-direction:column}
+.ptier.featured{background:var(--panel2);box-shadow:inset 0 0 0 1px var(--accent)}
+.ptier .t-name{font-size:11.5px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.ptier .t-price{font-family:"Anton",Impact,sans-serif;font-size:clamp(40px,4.6vw,54px);line-height:1;margin:10px 0 4px}
+.ptier .t-sub{font-family:"Archivo",sans-serif;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--sun)}
+.ptier ul{list-style:none;margin:20px 0 26px;padding:0;display:grid;gap:11px;flex:1}
+.ptier li{display:flex;gap:10px;font-size:14.5px;color:var(--muted);line-height:1.45}
+.ptier li::before{content:"";width:8px;height:8px;background:var(--accent);flex:0 0 auto;margin-top:7px}
+.ptier li strong{color:var(--ink)}
+.logo-rows{border:1px solid var(--line)}
+.logo-row{display:grid;grid-template-columns:190px 1fr;border-bottom:1px solid var(--line);background:var(--bg2)}
+.logo-row:last-child{border-bottom:0}
+@media(max-width:640px){.logo-row{grid-template-columns:1fr}}
+.logo-row .lr-k{padding:18px 20px;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--sun);border-right:1px solid var(--line);display:flex;align-items:center}
+@media(max-width:640px){.logo-row .lr-k{border-right:0;border-bottom:1px solid var(--line)}}
+.logo-row .lr-v{padding:18px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logo-slot{border:1px dashed var(--line-strong);color:var(--faint);font-size:11.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:12px 16px}
+
+/* ---------- forms ---------- */
+.form-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border:1px solid var(--line)}
+@media(max-width:900px){.form-wrap{grid-template-columns:1fr}}
+.form-side{background:var(--panel2);padding:34px}
+.form-side h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:30px;line-height:1;margin:10px 0 12px}
+.form-side p{color:var(--muted);font-size:15.5px;margin:0 0 14px}
+.form-side p strong{color:var(--ink)}
+.form-body{background:var(--bg2);padding:34px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:12px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin-bottom:8px}
+.field label .req{color:var(--accent)}
+.field input[type="text"],.field input[type="email"],.field input[type="tel"],.field input[type="url"],.field textarea,.field select{width:100%;background:var(--bg);border:1px solid var(--line-strong);color:var(--ink);padding:13px 14px;border-radius:0;font-size:15.5px}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px}
+.checks{display:grid;gap:4px}
+.checks label{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;letter-spacing:0;text-transform:none;padding:9px 10px;border:1px solid transparent;cursor:pointer;min-height:44px;margin:0}
+.checks label:hover{border-color:var(--line)}
+.checks input{width:19px;height:19px;accent-color:var(--accent);flex:0 0 auto}
+.form-msg{display:none;border:1px solid var(--accent);background:rgba(255,138,42,.08);padding:16px 18px;font-size:15px;margin-bottom:18px}
+.form-msg.show{display:block}
+.form-msg a{color:var(--sun);font-weight:700}
+
+/* ---------- faq / info ---------- */
+.faq{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.faq details{background:var(--bg2)}
+.faq summary{cursor:pointer;font-family:"Anton",Impact,sans-serif;text-transform:uppercase;font-size:18px;letter-spacing:.03em;padding:18px 20px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:14px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:26px;line-height:1;flex:0 0 auto}
+.faq details[open ] summary::after{content:"–";color:var(--sun)}
+.faq details p{color:var(--muted);margin:0;padding:0 20px 20px;font-size:15.5px;max-width:none}
+.faq details p strong{color:var(--ink)}
+.venue-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}
+@media(max-width:860px){.venue-grid{grid-template-columns:1fr}}
+.venue-cell{background:var(--bg2);padding:30px}
+.venue-cell h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:26px;margin:0 0 10px}
+.venue-cell p{color:var(--muted);margin:0 0 12px;font-size:15.5px}
+.venue-cell p strong{color:var(--ink)}
+.venue-cell ul{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:7px}
+.venue-cell ul strong{color:var(--ink)}
+
+/* ---------- page hero (sub views) ---------- */
+.page-hero{padding:64px 0 8px}
+.page-hero h1{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(46px,8vw,96px);line-height:.95;margin:12px 0 14px}
+.page-hero p{color:var(--muted);font-size:17px;max-width:none;margin:0}
+.page-hero p strong{color:var(--ink)}
+
+/* ---------- artist profile view ---------- */
+.back-btn{background:none;border:0;color:var(--sun);font-size:12px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;padding:12px 0;min-height:44px}
+.profile-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:0;border:1px solid var(--line);margin-top:10px}
+@media(max-width:900px){.profile-grid{grid-template-columns:1fr}}
+.profile-img{position:relative;min-height:420px;background:#241209}
+.profile-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.25) sepia(.3) saturate(1.15) contrast(1.06)}
+.profile-copy{background:var(--bg2);padding:38px}
+.profile-copy h1{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(42px,6vw,72px);line-height:.95;margin:10px 0 16px}
+.profile-copy p{color:var(--muted);font-size:16.5px;margin:0 0 16px}
+.profile-copy p strong{color:var(--ink)}
+.profile-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:22px 0}
+.profile-stats .ps{background:var(--bg);padding:16px}
+.profile-stats .ps b{display:block;font-family:"Anton",Impact,sans-serif;font-weight:400;font-size:30px;line-height:1}
+.profile-stats .ps span{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--sun)}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+
+/* ---------- modal ---------- */
+.modal-back{position:fixed;inset:0;background:rgba(5,2,1,.78);backdrop-filter:blur(6px);z-index:90;display:none;align-items:flex-end;justify-content:center;padding:0}
+.modal-back.open{display:flex}
+.modal{background:var(--bg2);border:1px solid var(--line-strong);width:min(880px,100%);max-height:92vh;overflow:auto;display:grid;grid-template-columns:.9fr 1.1fr}
+@media(max-width:700px){.modal{grid-template-columns:1fr}}
+.modal .m-img{position:relative;min-height:300px;background:#241209}
+.modal .m-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.25) sepia(.3) saturate(1.15) contrast(1.06)}
+.modal .m-copy{padding:30px}
+.modal .m-copy h3{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(32px,5vw,48px);line-height:.98;margin:8px 0 12px}
+.modal .m-copy p{color:var(--muted);font-size:15.5px;margin:0 0 14px}
+.modal .m-copy p strong{color:var(--ink)}
+.modal-close{position:absolute;top:10px;right:10px;z-index:3;background:rgba(12,6,5,.85);color:var(--ink);border:1px solid var(--line-strong);width:44px;height:44px;font-size:20px;cursor:pointer}
+.modal-wrap{position:relative;width:min(880px,100%)}
+
+/* ---------- apply band / footer / buybar ---------- */
+.apply-band{background:linear-gradient(120deg,#2a1506,#160a06 55%);border-bottom:1px solid var(--line);padding:64px 0}
+.apply-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+@media(max-width:860px){.apply-grid{grid-template-columns:1fr}}
+.apply-band h2{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(34px,5vw,56px);line-height:.98;margin:10px 0 12px}
+.apply-band p{color:var(--muted);margin:0;font-size:16px;max-width:none}
+.apply-band p strong{color:var(--ink)}
+footer{padding:52px 0 120px;background:#080302}
+.foot-logo{width:min(300px,70vw);background:#000;border:1px solid var(--line);padding:10px 14px;margin-bottom:22px}
+.foot-grid{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+.foot-grid nav{display:flex;gap:4px;flex-wrap:wrap}
+.foot-grid nav a,.foot-grid nav button{background:none;border:0;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:10px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
+.foot-grid nav a:hover,.foot-grid nav button:hover{color:var(--sun)}
+.foot-meta{color:var(--faint);font-size:13px;max-width:520px}
+.foot-meta strong{color:var(--ink)}
+.foot-meta a{color:var(--sun)}
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(12,6,5,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line-strong);transform:translateY(110%);transition:transform .35s ease;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow:hidden;max-width:100vw}
+.buybar.show{transform:none}
+.buybar-inner{display:flex;align-items:center;gap:16px;padding:10px 0}
+.buybar .bb-facts{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:1.5;min-width:0;flex:1 1 auto}
+.buybar .bb-facts b{color:var(--ink);display:block;font-size:13.5px}
+.buybar .btn{margin-left:auto;flex:0 1 auto}
+@media(max-width:560px){.buybar .bb-facts span{display:none}}
+@media (prefers-reduced-motion: reduce){.buybar{transition:none}.artist-card .ph img{transition:none}}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);background:var(--ink);color:#160a06;padding:11px 18px;font-weight:700;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:120;max-width:calc(100% - 32px);text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.mock-tag{display:inline-block;border:1px solid var(--accent);color:var(--accent);font-size:10.5px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;padding:6px 10px}
+</style>
+<link rel="canonical" href="https://www.futuristicfemmes.com/lineup" />
+<meta name="robots" content="index, follow" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Futuristic Femmes Stage" />
+<meta property="og:title" content="Lineup | Futuristic Femmes Stage, SXSW 2027, Austin, Texas" />
+<meta property="og:description" content="Futuristic Femmes Stage is a confirmed official SXSW stage returning to Austin, Texas on Wednesday, March 17, 2027, 8:00 PM to 2:00 AM at Nivel Austin, 422 E 6th St, Austin, TX 78701. An all female Hip-Hop and R&amp;B showcase founded by Tavia MD, with marketing and co-curation by RockLan One Marketing Agency." />
+<meta property="og:url" content="https://www.futuristicfemmes.com/lineup" />
+<meta property="og:image" content="https://www.futuristicfemmes.com/futuristic-femmes-og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Lineup | Futuristic Femmes Stage, SXSW 2027, Austin, Texas" />
+<meta name="twitter:description" content="Futuristic Femmes Stage is a confirmed official SXSW stage returning to Austin, Texas on Wednesday, March 17, 2027, 8:00 PM to 2:00 AM at Nivel Austin, 422 E 6th St, Austin, TX 78701. An all female Hip-Hop and R&amp;B showcase founded by Tavia MD, with marketing and co-curation by RockLan One Marketing Agency." />
+<meta name="twitter:image" content="https://www.futuristicfemmes.com/futuristic-femmes-og-image.jpg" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Event", "name": "Futuristic Femmes Stage", "startDate": "2027-03-17T20:00:00-05:00", "endDate": "2027-03-18T02:00:00-05:00", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Nivel Austin", "address": {"@type": "PostalAddress", "streetAddress": "422 E 6th St", "addressLocality": "Austin", "addressRegion": "TX", "postalCode": "78701", "addressCountry": "US"}}, "image": "https://www.futuristicfemmes.com/futuristic-femmes-og-image.jpg", "description": "Futuristic Femmes Stage is a confirmed official SXSW stage returning to Austin, Texas on Wednesday, March 17, 2027, 8:00 PM to 2:00 AM at Nivel Austin, 422 E 6th St, Austin, TX 78701. An all female Hip-Hop and R&B showcase founded by Tavia MD, with marketing and co-curation by RockLan One Marketing Agency.", "organizer": [{"@type": "Organization", "name": "Tavia MD", "url": "https://www.futuristicfemmes.com"}, {"@type": "Organization", "name": "RockLan One Marketing Agency", "url": "https://www.rocklanone.com"}]}</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TCHCHXVJ75"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-TCHCHXVJ75');
+</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="/" aria-label="Futuristic Femmes, home">
+      <img src="img/futuristic-femmes-logo-orange-web.png" alt="Futuristic Femmes logo" width="760" height="447" />
+      <span class="brand-word"><span class="script">Futuristic Femmes</span><span class="brand-tag">All Female Showcase</span></span>
+    </a>
+    <nav class="mainnav" aria-label="Primary">
+      <a href="/lineup" aria-current="page">Lineup</a>
+      <a href="/experience" aria-current="false">The Experience</a>
+      <a href="/info" aria-current="false">Event Info</a>
+      <a href="/partners" aria-current="false">Partners</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-outline btn-sm" href="apply.html" target="_blank" rel="noopener">Apply to Perform</a>
+      <a class="btn btn-accent btn-sm" href="/#tickets">Get Tickets →</a>
+    </div>
+  </div>
+  <nav class="mobilenav" aria-label="Primary mobile">
+    <div class="row">
+      <a href="/">Home</a>
+      <a href="/lineup" aria-current="page">Lineup</a>
+      <a href="/experience">The Experience</a>
+      <a href="/info">Event Info</a>
+      <a href="/partners">Partners</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+<!-- ================= LINEUP ================= -->
+<div class="view active" data-view="lineup">
+  <div class="wrap">
+    <div class="page-hero">
+      <div class="label label-accent">01, Lineup</div>
+      <h1>The <span class="chrome-text">Lineup</span></h1>
+      <p>Every legacy artist opens a full artist profile. The 2027 headline stage is <strong>to be announced</strong>, below it, the Legacy, Top Tier from past editions, with the audience each artist brought to this stage.</p>
+    </div>
+    <section class="block" style="border-bottom:0;padding-top:36px">
+      <div class="tier-head">
+        <h3>Headline Stage, 2027</h3><span class="tagline">the reveal is coming</span><span class="meta">8 PM – 2 AM · Nivel Austin</span>
+      </div>
+      <div class="tba-grid">
+        <div class="tba-card"><span class="label">Headliner 01</span><div class="big">To Be<br />Announced</div><p>Headliners Names Will Be Released Starting January 2027.</p></div>
+        <div class="tba-card"><span class="label">Headliner 02</span><div class="big">To Be<br />Announced</div><p>Headliners Names Will Be Released Starting January 2027.</p></div>
+        <div class="tba-card"><span class="label">Headliner 03</span><div class="big">To Be<br />Announced</div><p>Headliners Names Will Be Released Starting January 2027.</p></div>
+      </div>
+      <div class="host-strip">More Artists To Be Announced ✱ <span>Apply at FuturisticFemmes.com</span></div>
+
+      <div class="tier-head" style="margin-top:52px">
+        <h3>Legacy, Top Tier</h3><span class="tagline">past featured performers</span><span class="meta">Full Profiles →</span>
+      </div>
+      <div class="artist-grid" id="lineupTopGrid"></div>
+
+      <div class="lineup-note"><strong>About these names:</strong> every performer on this page is a past featured performer from earlier editions of Futuristic Femmes. Follower and listener figures are the combined audience figures published on FuturisticFemmes.com. The 2027 lineup will be announced separately.</div>
+    </section>
+  </div>
+  <section class="apply-band" aria-label="Apply to perform">
+    <div class="wrap apply-grid">
+      <div>
+        <div class="label">Open Intake</div>
+        <h2>Perform on<br />This Stage.</h2>
+        <p>Applications for March 17, 2027 are open now and reviewed by the curation team. Selected artists are contacted directly.</p>
+      </div>
+      <div><a class="btn btn-accent" href="apply.html" target="_blank" rel="noopener" style="width:100%">Start Your Application →</a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= ARTIST PROFILE ================= -->
+<div class="view" data-view="artist">
+  <div class="wrap">
+    <div class="page-hero" style="padding-bottom:0">
+      <button class="back-btn" type="button" data-back-lineup>← Back to the Lineup</button>
+      <div class="profile-grid">
+        <div class="profile-img"><img id="pfImg" src="img/futuristic-femmes-performer-omeretta.jpg" alt="Portrait of a past featured performer at Futuristic Femmes" /></div>
+        <div class="profile-copy">
+          <div class="label label-accent" id="pfStage">Past Featured Performer</div>
+          <h1 class="chrome-text" id="pfName">Artist</h1>
+          <p id="pfBio"></p>
+          <div class="profile-stats">
+            <div class="ps"><b id="pfIg">–</b><span>Instagram Followers</span></div>
+            <div class="ps"><b id="pfSp">–</b><span>Spotify Monthly Listeners</span></div>
+          </div>
+          <p style="font-size:13.5px">Audience figures as published on FuturisticFemmes.com for past editions of the stage. The 2027 lineup is to be announced.</p>
+        </div>
+      </div>
+    </div>
+    <section class="block" style="border-bottom:0">
+      <div class="tier-head"><h3>More From Legacy, Top Tier</h3><span class="meta">Full Profiles →</span></div>
+      <div class="artist-grid" id="profileMoreGrid"></div>
+    </section>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-logo"><img src="img/futuristic-femmes-logo-orange-web.png" alt="Futuristic Femmes logo, Futuristic Femmes logo with ALL FEMALE SHOWCASE lettering" width="760" height="447" /></div>
+    <div class="foot-grid">
+      <div class="foot-meta">
+        <strong>Futuristic Femmes Stage</strong> · An official SXSW stage<br />
+        Wednesday, March 17, 2027 · 8 PM – 2 AM · Nivel Austin, 422 E 6th St, Austin, TX 78701<br />
+        Founded and curated by Tavia MD. Marketing and co-curation by RockLan One Marketing Agency.<br />
+        Live site: <a href="/">FuturisticFemmes.com</a> · Artists: <a href="apply.html" target="_blank" rel="noopener">Apply to Perform</a> · Brands: <a href="sponsor.html" target="_blank" rel="noopener">Partner With Us</a>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/">Home</a>
+        <a href="/lineup" aria-current="page">Lineup</a>
+        <a href="/experience">Experience</a>
+        <a href="/info">Event Info</a>
+        <a href="/partners">Partners</a>
+      </nav>
+    </div>
+    <p style="color:var(--faint);font-size:12.5px;margin-top:22px">Event facts, past performers, audience figures and sponsorship tiers are the real Futuristic Femmes program; the 2027 lineup, ticket prices, doors time and age policy are unpublished and shown as TBA.</p>
+  </div>
+</footer>
+
+<div class="buybar" id="buybar" aria-hidden="true">
+  <div class="wrap buybar-inner">
+    <div class="bb-facts"><b>Futuristic Femmes · Mar 17, 2027</b><span>8 PM – 2 AM · Nivel Austin · Austin, TX · </span>Price TBA</div>
+    <a class="btn btn-accent btn-sm" href="/#tickets">Get Tickets →</a>
+  </div>
+</div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal-wrap">
+    <button class="modal-close" type="button" id="modalClose" aria-label="Close">×</button>
+    <div class="modal">
+      <div class="m-img"><img id="modalImg" src="img/futuristic-femmes-performer-bianca-bonnie.jpg" alt="Portrait of a past featured performer at Futuristic Femmes" /></div>
+      <div class="m-copy">
+        <div class="label label-accent">Past Featured Performer</div>
+        <h3 id="modalName">Artist</h3>
+        <p id="modalBio"></p>
+        <div class="profile-stats" style="margin:16px 0">
+          <div class="ps"><b id="modalIg">–</b><span>Instagram</span></div>
+          <div class="ps"><b id="modalSp">–</b><span>Spotify Monthly</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var PAGE="lineup";
+  var performers=[
+    {name:"Omeretta",img:"img/futuristic-femmes-performer-omeretta.jpg",ig:"1.8M",sp:"33.1K",tier:"top"},
+    {name:"Stunna Girl",img:"img/futuristic-femmes-performer-stunna-girl.jpg",ig:"1.8M",sp:"1M",tier:"top"},
+    {name:"Tokyo Jetz",img:"img/futuristic-femmes-performer-tokyo-jetz.jpg",ig:"1.7M",sp:"44.9K",tier:"top"},
+    {name:"Renni Rucci",img:"img/futuristic-femmes-performer-renni-rucci.jpg",ig:"1.5M",sp:"140.8K",tier:"top"},
+    {name:"Lola Brooke",img:"img/futuristic-femmes-performer-lola-brooke.jpg",ig:"1.5M",sp:"450.1K",tier:"top"},
+    {name:"Jourdin Pauline",img:"img/futuristic-femmes-performer-jourdin-pauline.jpg",ig:"1.5M",sp:"19.4K",tier:"top"},
+    {name:"Bianca Bonnie",img:"img/futuristic-femmes-performer-bianca-bonnie.jpg",ig:"1.3M",sp:"1.5K",tier:"top"},
+    {name:"Just Brittany",img:"img/futuristic-femmes-performer-just-brittany.jpg",ig:"1M",sp:"29.6K",tier:"top"},
+    {name:"K Carbon",img:"img/futuristic-femmes-performer-k-carbon.jpg",ig:"662.3K",sp:"366.4K",tier:"top"},
+    {name:"Pap Chanel",img:"img/futuristic-femmes-performer-pap-chanel.jpg",ig:"392K",sp:"51.6K",tier:"top"},
+    {name:"Stiff Barbie",img:"img/futuristic-femmes-performer-stiff-barbie.jpg",ig:"297.1K",sp:"14.6K",tier:"top"},
+    {name:"Stella Standingbear",img:"img/futuristic-femmes-performer-stella-standingbear.jpg",ig:"131.4K",sp:"40.7K",tier:"top"},
+    {name:"Only Heaven",img:"img/futuristic-femmes-performer-only-heaven.jpg",ig:"106.6K",sp:"253.7K",tier:"top"},
+    {name:"Serena Smart",img:"img/futuristic-femmes-performer-serena-smart.jpg",ig:"101K",sp:"1.1K",tier:"top"}
+  ];
+  function slugOf(p){
+    return p.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"");
+  }
+  function bio(p){
+    return p.name+" is confirmed as a past featured performer of the Futuristic Femmes Stage, part of the legacy top tier that built this platform across its earlier editions. She returns to this page when the 2027 lineup conversation opens.";
+  }
+  function card(p,mode){
+    var b;
+    if(mode==="link"){
+      b=document.createElement("a");
+      b.href="/lineup#"+slugOf(p);
+    }else{
+      b=document.createElement("button");
+      b.type="button";
+    }
+    b.className="artist-card";
+    b.setAttribute("aria-label",p.name+", past featured performer, "+(mode==="profile"?"open profile":"open quick view"));
+    b.innerHTML='<span class="ph"><img loading="lazy" alt=""><span class="stage-tag">'+"Legacy · Top Tier"+'</span></span>'+
+      '<span class="info"><span class="name"></span>'+
+      '<span class="stats"><span>IG <b></b></span><span>Spotify <b></b></span></span>'+
+      '<span class="go">'+"Artist Profile →"+'</span></span>';
+    b.querySelector("img").src=p.img;
+    b.querySelector("img").alt="Portrait card for "+p.name+", past featured performer at Futuristic Femmes";
+    b.querySelector(".name").textContent=p.name;
+    var bs=b.querySelectorAll(".stats b"); bs[0].textContent=p.ig; bs[1].textContent=p.sp+" monthly";
+    if(mode==="profile"){ b.addEventListener("click",function(){ openProfile(p); }); }
+    else if(mode==="modal"){ b.addEventListener("click",function(){ openModal(p); }); }
+    return b;
+  }
+  function fill(id,list,mode){
+    var g=document.getElementById(id); if(!g) return;
+    list.forEach(function(p){ g.appendChild(card(p,mode)); });
+  }
+  fill("homeLegacyGrid",performers,"link");
+  fill("lineupTopGrid",performers,"profile");
+  fill("profileMoreGrid",performers.slice(0,3),"profile");
+
+  /* ---------- artist profile (lineup page) ---------- */
+  var lineupView=document.querySelector('[data-view="lineup"]');
+  var artistView=document.querySelector('[data-view="artist"]');
+  function openProfile(p){
+    if(!artistView) return;
+    document.getElementById("pfImg").src=p.img;
+    document.getElementById("pfImg").alt="Portrait of "+p.name+", past featured performer at Futuristic Femmes";
+    document.getElementById("pfName").textContent=p.name;
+    document.getElementById("pfBio").textContent=bio(p);
+    document.getElementById("pfIg").textContent=p.ig;
+    document.getElementById("pfSp").textContent=p.sp;
+    if(lineupView){ lineupView.classList.remove("active"); }
+    artistView.classList.add("active");
+    window.scrollTo({top:0,behavior:"auto"});
+    try{ history.replaceState(null,"","#"+slugOf(p)); }catch(e){}
+  }
+  function closeProfile(){
+    if(!artistView) return;
+    artistView.classList.remove("active");
+    if(lineupView){ lineupView.classList.add("active"); }
+    window.scrollTo({top:0,behavior:"auto"});
+    try{ history.replaceState(null,"",location.pathname); }catch(e){}
+  }
+  document.querySelectorAll("[data-back-lineup]").forEach(function(el){
+    el.addEventListener("click",function(){ closeProfile(); });
+  });
+
+  var toastTimer=null;
+  function toast(msg){
+    var t=document.getElementById("toast"); if(!t) return;
+    t.textContent=msg; t.classList.add("show");
+    clearTimeout(toastTimer); toastTimer=setTimeout(function(){ t.classList.remove("show"); },2600);
+  }
+
+  /* ---------- modal ---------- */
+  var back=document.getElementById("modalBack");
+  function openModal(p){
+    document.getElementById("modalImg").src=p.img;
+    document.getElementById("modalImg").alt="Portrait of "+p.name+", past featured performer at Futuristic Femmes";
+    document.getElementById("modalName").textContent=p.name;
+    document.getElementById("modalBio").textContent=bio(p);
+    document.getElementById("modalIg").textContent=p.ig;
+    document.getElementById("modalSp").textContent=p.sp;
+    back.classList.add("open");
+    document.getElementById("modalClose").focus();
+  }
+  function closeModal(){ if(back){ back.classList.remove("open"); } }
+  if(back){
+    document.getElementById("modalClose").addEventListener("click",closeModal);
+    back.addEventListener("click",function(e){ if(e.target===back) closeModal(); });
+  }
+  document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeModal(); });
+
+  /* ---------- marquee ---------- */
+  var items=["Futuristic Femmes","Wed · Mar 17 · 2027","Nivel Austin","Hip-Hop · R&B","An Official SXSW Stage","More Artists To Be Announced","Founded by Tavia MD"];
+  var track=document.getElementById("marqueeTrack");
+  if(track){
+    var html="";
+    for(var r=0;r<2;r++){ items.forEach(function(it){ html+="<span>"+it+" <i>✱</i></span>"; }); }
+    track.innerHTML=html;
+  }
+
+  /* ---------- countdown ---------- */
+  var target=new Date("2027-03-17T20:00:00-05:00").getTime();
+  function pad(n){ return (n<10?"0":"")+n; }
+  function tick(){
+    var diff=Math.max(0,target-Date.now());
+    var d=Math.floor(diff/86400000);
+    var h=Math.floor(diff%86400000/3600000);
+    var m=Math.floor(diff%3600000/60000);
+    var s=Math.floor(diff%60000/1000);
+    document.querySelectorAll("[data-cd='d']").forEach(function(el){ el.textContent=d; });
+    document.querySelectorAll("[data-cd='h']").forEach(function(el){ el.textContent=pad(h); });
+    document.querySelectorAll("[data-cd='m']").forEach(function(el){ el.textContent=pad(m); });
+    document.querySelectorAll("[data-cd='s']").forEach(function(el){ el.textContent=pad(s); });
+  }
+  tick(); setInterval(tick,1000);
+
+  /* ---------- buy bar ---------- */
+  var buybar=document.getElementById("buybar");
+  function onScroll(){
+    var show=window.scrollY>620 && PAGE==="home";
+    buybar.classList.toggle("show",show);
+    buybar.setAttribute("aria-hidden",show?"false":"true");
+  }
+  window.addEventListener("scroll",onScroll,{passive:true});
+  setInterval(onScroll,800);
+
+  /* ---------- partners form ---------- */
+  document.querySelectorAll("[data-inquire]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var sel=document.getElementById("sf-tier"); if(sel) sel.value=btn.getAttribute("data-inquire");
+      var f=document.getElementById("inquire"); if(f) f.scrollIntoView({behavior:"smooth",block:"start"});
+    });
+  });
+  var form=document.getElementById("sponsorForm");
+  if(form){
+    form.addEventListener("submit",function(e){
+      e.preventDefault();
+      if(!form.checkValidity()){ form.reportValidity(); return; }
+      document.getElementById("sponsorMsg").classList.add("show");
+      document.getElementById("sponsorMsg").scrollIntoView({behavior:"smooth",block:"center"});
+    });
+  }
+
+  /* ---------- artist deep link (lineup page) ---------- */
+  if(PAGE==="lineup"){
+    var deepHash=(location.hash||"").replace("#","");
+    if(deepHash){
+      performers.forEach(function(p){ if(slugOf(p)===deepHash){ openProfile(p); } });
+    }
+  }
+})();
+</script>
+</body>
+</html>
