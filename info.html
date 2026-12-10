@@ -51,7 +51,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 .topbar{position:sticky;top:0;z-index:60;background:rgba(12,6,5,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topbar-inner{display:flex;align-items:center;gap:20px;padding:10px 0}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:0 0 auto}
-.brand img{height:52px;width:auto;background:#000;border:1px solid var(--line)}
+.brand img{height:74px;width:auto;background:#000;border:1px solid var(--line)}
 .brand-word{line-height:.95}
 .brand-word .script{display:block;font-size:17px;color:var(--ink);letter-spacing:.12em;line-height:1.1}
 .brand-word .brand-tag{display:block;font-size:9.5px;font-weight:800;letter-spacing:.34em;text-transform:uppercase;color:var(--accent);margin-top:3px}
@@ -69,7 +69,7 @@ button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]
 .btn-sun:hover{background:#ffa04d}
 .btn-sm{font-size:13.5px;padding:9px 14px;min-height:44px}
 @media(max-width:1020px){.mainnav{display:none}}
-@media(max-width:560px){.brand-word{display:none}.head-actions .btn-outline{display:none}.brand img{height:42px}.topbar-inner{gap:10px}.head-actions{gap:6px}.head-actions .btn{padding:10px 12px;font-size:13px;letter-spacing:.03em}}
+@media(max-width:560px){.brand-word{display:none}.head-actions .btn-outline{display:none}.brand img{height:56px}.topbar-inner{gap:10px}.head-actions{gap:6px}.head-actions .btn{padding:10px 12px;font-size:13px;letter-spacing:.03em}}
 
 /* mobile nav row */
 .mobilenav{display:none;border-top:1px solid var(--line)}
@@ -296,7 +296,7 @@ section.block{padding:72px 0;border-bottom:1px solid var(--line)}
 .profile-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:0;border:1px solid var(--line);margin-top:10px}
 @media(max-width:900px){.profile-grid{grid-template-columns:1fr}}
 .profile-img{position:relative;min-height:420px;background:#241209}
-.profile-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.25) sepia(.3) saturate(1.15) contrast(1.06)}
+.profile-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;filter:grayscale(.25) sepia(.3) saturate(1.15) contrast(1.06)}
 .profile-copy{background:var(--bg2);padding:38px}
 .profile-copy h1{font-family:"Anton",Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(42px,6vw,72px);line-height:.95;margin:10px 0 16px}
 .profile-copy p{color:var(--muted);font-size:16.5px;margin:0 0 16px}
@@ -329,7 +329,7 @@ section.block{padding:72px 0;border-bottom:1px solid var(--line)}
 .apply-band p{color:var(--muted);margin:0;font-size:16px;max-width:none}
 .apply-band p strong{color:var(--ink)}
 footer{padding:52px 0 120px;background:#080302}
-.foot-logo{width:min(300px,70vw);background:#000;border:1px solid var(--line);padding:10px 14px;margin-bottom:22px}
+.foot-logo{width:190px;height:190px;background:#000;border:1px solid var(--line);padding:14px;margin:0 auto 22px;display:flex;align-items:center;justify-content:center}.foot-logo img{width:100%;height:100%;object-fit:contain}
 .foot-grid{display:flex;justify-content:space-between;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
 .foot-grid nav{display:flex;gap:4px;flex-wrap:wrap}
 .foot-grid nav a,.foot-grid nav button{background:none;border:0;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:10px;cursor:pointer;min-height:44px;text-decoration:none;display:inline-flex;align-items:center}
@@ -377,7 +377,7 @@ gtag('config', 'G-TCHCHXVJ75');
   <div class="wrap topbar-inner">
     <a class="brand" href="/" aria-label="Futuristic Femmes, home">
       <img src="img/futuristic-femmes-logo-orange-web.png" alt="Futuristic Femmes logo" width="760" height="447" />
-      <span class="brand-word"><span class="script">Futuristic Femmes</span><span class="brand-tag">All Female Showcase</span></span>
+      <span class="brand-word"><span class="script">Futuristic Femmes</span><span class="brand-tag">OFFICIAL 2027 SXSW STAGE</span></span>
     </a>
     <nav class="mainnav" aria-label="Primary">
       <a href="/lineup" aria-current="false">Lineup</a>
@@ -387,7 +387,7 @@ gtag('config', 'G-TCHCHXVJ75');
     </nav>
     <div class="head-actions">
       <a class="btn btn-outline btn-sm" href="apply.html" target="_blank" rel="noopener">Apply to Perform</a>
-      <a class="btn btn-accent btn-sm" href="/#tickets">Get Tickets →</a>
+      <a class="btn btn-accent btn-sm" href="/tickets">Get Tickets →</a>
     </div>
   </div>
   <nav class="mobilenav" aria-label="Primary mobile">
@@ -416,8 +416,8 @@ gtag('config', 'G-TCHCHXVJ75');
         <div class="detail"><div class="k">Show Time</div><div class="v">8 PM – 2 AM</div><div class="s">Central Time</div></div>
         <div class="detail"><div class="k">Venue</div><div class="v">Nivel Austin</div><div class="s">Downtown, 6th Street</div></div>
         <div class="detail"><div class="k">Location</div><div class="v">422 E 6th St</div><div class="s">Austin, TX 78701</div></div>
-        <div class="detail"><div class="k">Doors Open</div><div class="v">TBA</div><div class="s"><b>To be announced</b> with ticketing</div></div>
-        <div class="detail"><div class="k">Age Requirement</div><div class="v">TBA</div><div class="s"><b>To be announced</b> with ticketing</div></div>
+        <div class="detail"><div class="k">Doors Open</div><div class="v">8 PM</div><div class="s">Nivel Austin</div></div>
+        <div class="detail"><div class="k">Age Requirement</div><div class="v">18+</div><div class="s">18 and over</div></div>
       </div>
 
       <div class="venue-grid" style="margin-top:1px">
@@ -474,7 +474,7 @@ gtag('config', 'G-TCHCHXVJ75');
         </details>
         <details>
           <summary>What time do doors open, and what is the age policy?</summary>
-          <p>Both are <strong>to be announced</strong> with the ticket announcement. Nothing is published here until it is set.</p>
+          <p>Doors open at <strong>8 PM</strong>, and the age requirement is <strong>18+</strong>.</p>
         </details>
         <details>
           <summary>How do artists perform on this stage?</summary>
@@ -496,13 +496,11 @@ gtag('config', 'G-TCHCHXVJ75');
 
 <footer>
   <div class="wrap">
-    <div class="foot-logo"><img src="img/futuristic-femmes-logo-orange-web.png" alt="Futuristic Femmes logo, Futuristic Femmes logo with ALL FEMALE SHOWCASE lettering" width="760" height="447" /></div>
+    <div class="foot-logo"><img src="img/futuristic-femmes-logo-orange-web.png" alt="Futuristic Femmes logo, Futuristic Femmes logo with OFFICIAL 2027 SXSW STAGE lettering" width="760" height="447" /></div>
     <div class="foot-grid">
       <div class="foot-meta">
         <strong>Futuristic Femmes Stage</strong> · An official SXSW stage<br />
-        Wednesday, March 17, 2027 · 8 PM – 2 AM · Nivel Austin, 422 E 6th St, Austin, TX 78701<br />
-        Founded and curated by Tavia MD. Marketing and co-curation by RockLan One Marketing Agency.<br />
-        Live site: <a href="/">FuturisticFemmes.com</a> · Artists: <a href="apply.html" target="_blank" rel="noopener">Apply to Perform</a> · Brands: <a href="sponsor.html" target="_blank" rel="noopener">Partner With Us</a>
+        Founded and curated by Tavia MD. Marketing and co-curation by RockLan One Marketing Agency.
       </div>
       <nav aria-label="Footer">
         <a href="/">Home</a>
@@ -512,14 +510,13 @@ gtag('config', 'G-TCHCHXVJ75');
         <a href="/partners">Partners</a>
       </nav>
     </div>
-    <p style="color:var(--faint);font-size:12.5px;margin-top:22px">Event facts, past performers, audience figures and sponsorship tiers are the real Futuristic Femmes program; the 2027 lineup, ticket prices, doors time and age policy are unpublished and shown as TBA.</p>
   </div>
 </footer>
 
 <div class="buybar" id="buybar" aria-hidden="true">
   <div class="wrap buybar-inner">
     <div class="bb-facts"><b>Futuristic Femmes · Mar 17, 2027</b><span>8 PM – 2 AM · Nivel Austin · Austin, TX · </span>Price TBA</div>
-    <a class="btn btn-accent btn-sm" href="/#tickets">Get Tickets →</a>
+    <a class="btn btn-accent btn-sm" href="/tickets">Get Tickets →</a>
   </div>
 </div>
 
@@ -654,11 +651,11 @@ gtag('config', 'G-TCHCHXVJ75');
   document.addEventListener("keydown",function(e){ if(e.key==="Escape") closeModal(); });
 
   /* ---------- marquee ---------- */
-  var items=["Futuristic Femmes","Wed · Mar 17 · 2027","Nivel Austin","Hip-Hop · R&B","An Official SXSW Stage","More Artists To Be Announced","Founded by Tavia MD"];
+  var items=["Futuristic Femmes","Austin Texas","SXSW 2027"];
   var track=document.getElementById("marqueeTrack");
   if(track){
     var html="";
-    for(var r=0;r<2;r++){ items.forEach(function(it){ html+="<span>"+it+" <i>✱</i></span>"; }); }
+    for(var r=0;r<2;r++){ items.forEach(function(it){ html+="<span>"+it+" <i>|</i></span>"; }); }
     track.innerHTML=html;
   }
 
@@ -681,7 +678,7 @@ gtag('config', 'G-TCHCHXVJ75');
   /* ---------- buy bar ---------- */
   var buybar=document.getElementById("buybar");
   function onScroll(){
-    var show=window.scrollY>620 && PAGE==="home";
+    var show=window.scrollY>620;
     buybar.classList.toggle("show",show);
     buybar.setAttribute("aria-hidden",show?"false":"true");
   }
@@ -700,8 +697,37 @@ gtag('config', 'G-TCHCHXVJ75');
     form.addEventListener("submit",function(e){
       e.preventDefault();
       if(!form.checkValidity()){ form.reportValidity(); return; }
-      document.getElementById("sponsorMsg").classList.add("show");
-      document.getElementById("sponsorMsg").scrollIntoView({behavior:"smooth",block:"center"});
+      var btn=document.getElementById("submit-btn");
+      btn.disabled=true; btn.textContent="Sending...";
+      var data={};
+      new FormData(form).forEach(function(v,k){
+        if(Object.prototype.hasOwnProperty.call(data,k)){ data[k]=data[k]+", "+v; }
+        else{ data[k]=v; }
+      });
+      data._subject="Futuristic Femmes Sponsorship Inquiry";
+      data._template="table";
+      function sendForm(){
+        var fd=new FormData();
+        Object.keys(data).forEach(function(k){ fd.append(k,data[k]); });
+        return fetch("https://rocklan-forms.rocklanone.workers.dev/",{
+          method:"POST",
+          body:fd,
+          headers:{"Accept":"application/json"}
+        }).then(function(r){
+          if(!r.ok){ throw new Error("send failed"); }
+          return r.json();
+        }).then(function(j){
+          if(String(j.success)!=="true"){ throw new Error("send failed"); }
+        });
+      }
+      sendForm().then(function(){
+        form.style.display="none";
+        document.getElementById("thank-you").style.display="block";
+        document.getElementById("inquire").scrollIntoView({behavior:"smooth",block:"start"});
+      }).catch(function(){
+        document.getElementById("form-error").style.display="block";
+        btn.disabled=false; btn.textContent="Send Inquiry \u2192";
+      });
     });
   }
 

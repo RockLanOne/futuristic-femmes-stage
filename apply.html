@@ -51,8 +51,8 @@ p{text-align:justify}
 .topbar{position:sticky;top:0;z-index:40;background:rgba(7,6,8,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
 .brand{display:flex;align-items:center;text-decoration:none;flex:0 0 auto}
-.brand-logo{height:64px;width:auto;object-fit:contain}
-@media(max-width:760px){.brand-logo{height:52px}}
+.brand-logo{height:88px;width:auto;object-fit:contain}
+@media(max-width:760px){.brand-logo{height:68px}}
 .nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:center;align-items:center}
 .nav a{text-decoration:none;font-size:12.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:10px 12px;min-height:40px;display:inline-flex;align-items:center;color:var(--ink)}
 .nav a:hover{color:var(--accent)}
@@ -66,8 +66,8 @@ section{padding:64px 0;border-bottom:1px solid var(--line)}
 .section-head h2{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;line-height:1;margin:12px 0 14px;font-size:clamp(34px,5vw,56px)}
 .section-head p{color:var(--muted);font-size:16.5px;margin:0}
 footer{padding:44px 0 30px;color:var(--muted);font-size:14px}
-.footer-logo{display:inline-block;line-height:0;margin-bottom:16px}
-.footer-logo img{height:88px;width:auto}
+.footer-logo{display:flex;justify-content:center;line-height:0;margin-bottom:16px}
+.footer-logo img{height:150px;width:150px;object-fit:contain}
 .footer-event{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:19px;color:var(--ink);letter-spacing:.04em;line-height:1.35}
 .footer-nav{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0}
 .footer-nav a{text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:8px 10px;color:var(--ink)}
@@ -94,6 +94,13 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-
 #thank-you h2{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:2rem;margin:0 0 12px}
 #thank-you p{text-align:center}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+.buybar{position:fixed;left:0;right:0;bottom:0;z-index:70;background:rgba(7,6,8,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s ease;padding-bottom:env(safe-area-inset-bottom,0px);overflow:hidden;max-width:100vw}
+.buybar.show{transform:none}
+.buybar-inner{display:flex;align-items:center;gap:16px;padding:10px 0}
+.buybar .bb-facts{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:1.5;min-width:0;flex:1 1 auto}
+.buybar .bb-facts b{color:var(--ink);display:block;font-size:13.5px}
+.buybar .btn{margin-left:auto;flex:0 1 auto;min-height:46px;padding:11px 20px;font-size:14px}
+@media(max-width:560px){.buybar .bb-facts span{display:none}}
 </style>
 </head>
 <body>
@@ -107,7 +114,7 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-
       <a href="/#experience">The Experience</a>
       <a href="/#info">Event Info</a>
       <a href="/#partners">Partners</a>
-      <a class="btn" href="/#tickets">Get Tickets</a>
+      <a class="btn" href="/tickets">Get Tickets</a>
     </nav>
   </div>
 </header>
@@ -201,19 +208,25 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-
 <footer>
   <div class="wrap">
     <span class="footer-logo"><img src="img/futuristic-femmes-logo-orange.png" alt="Futuristic Femmes official logo"></span>
-    <div class="footer-event">Futuristic Femmes Stage · Wednesday, March 17, 2027 · 8 PM to 2 AM · Nivel Austin, 422 E 6th St, Austin, TX 78701</div>
     <nav class="footer-nav" aria-label="Footer">
       <a href="/#lineup">Lineup</a>
       <a href="/#experience">The Experience</a>
       <a href="/#info">Event Info</a>
       <a href="/#partners">Partners</a>
       <a href="apply">Apply to Perform</a>
-      <a href="sponsor">Partner With Us</a>
+      <a href="/partners">Partner With Us</a>
     </nav>
     <p>Founded and curated by Tavia MD. Marketing and co-curation by RockLan One Marketing Agency.</p>
     <p>© 2026 Futuristic Femmes Stage. All rights reserved.</p>
   </div>
 </footer>
+
+<div class="buybar" id="buybar" aria-hidden="true">
+  <div class="wrap buybar-inner">
+    <div class="bb-facts"><b>Futuristic Femmes · Mar 17, 2027</b><span>8 PM – 2 AM · Nivel Austin · Austin, TX · </span>Price TBA</div>
+    <a class="btn" href="/tickets">Get Tickets →</a>
+  </div>
+</div>
 
 <script>
 document.getElementById('apply-form').addEventListener('submit', function (e) {
@@ -251,6 +264,18 @@ document.getElementById('apply-form').addEventListener('submit', function (e) {
     btn.disabled = false; btn.textContent = 'Submit Application';
   });
 });
+</script>
+<script>
+(function(){
+  var buybar=document.getElementById('buybar');
+  function onScroll(){
+    var show=window.scrollY>620;
+    buybar.classList.toggle('show',show);
+    buybar.setAttribute('aria-hidden',show?'false':'true');
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  setInterval(onScroll,800);
+})();
 </script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </body>
