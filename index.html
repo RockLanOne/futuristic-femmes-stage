@@ -741,9 +741,11 @@ gtag('config', 'G-TCHCHXVJ75');
   var items=["Futuristic Femmes","Austin Texas","SXSW 2027"];
   var track=document.getElementById("marqueeTrack");
   if(track){
-    var html="";
-    for(var r=0;r<2;r++){ items.forEach(function(it){ html+="<span>"+it+" <i>|</i></span>"; }); }
-    track.innerHTML=html;
+    var half="";
+    var repsPerHalf=10;
+    for(var r=0;r<repsPerHalf;r++){ items.forEach(function(it){ half+="<span>"+it+" <i>|</i></span>"; }); }
+    track.innerHTML=half+half;
+    track.style.animationDuration=(36*repsPerHalf)+"s";
   }
 
   /* ---------- countdown ---------- */
