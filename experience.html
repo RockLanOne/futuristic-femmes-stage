@@ -372,6 +372,16 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-TCHCHXVJ75');
 </script>
+<style>
+/* Mobile menu button (Powered By pattern) */
+.menu-btn{display:none}
+@media(max-width:1020px){
+.menu-btn{display:block;background:none;border:1px solid var(--line);color:var(--ink);border-radius:3px;padding:10px 13px;font:inherit;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;cursor:pointer}
+.mobilenav{display:none}
+.mobilenav.open{display:block;background:rgba(12,6,5,.97)}
+.mobilenav.open .row{flex-direction:column;flex-wrap:nowrap;gap:8px;padding:12px 24px 24px}
+}
+</style>
 </head>
 <body>
 
@@ -390,9 +400,10 @@ gtag('config', 'G-TCHCHXVJ75');
     <div class="head-actions">
       <a class="btn btn-outline btn-sm" href="apply.html" target="_blank" rel="noopener">Apply to Perform</a>
       <a class="btn btn-accent btn-sm" href="/tickets">Get Tickets →</a>
+      <button class="menu-btn" type="button" data-menu-btn aria-expanded="false" aria-controls="mobile-nav">Menu</button>
     </div>
   </div>
-  <nav class="mobilenav" aria-label="Primary mobile">
+  <nav class="mobilenav" id="mobile-nav" aria-label="Primary mobile">
     <div class="row">
       <a href="/">Home</a>
       <a href="/lineup">Lineup</a>
@@ -723,6 +734,9 @@ gtag('config', 'G-TCHCHXVJ75');
     }
   }
 })();
+</script>
+<script>
+(function(){if(window.__rlMenuInit)return;window.__rlMenuInit=true;document.addEventListener('click',function(e){var b=e.target.closest('[data-menu-btn]');if(!b)return;var n=document.getElementById(b.getAttribute('aria-controls'));if(!n)return;var o=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',String(o));n.classList.toggle('open',o);});document.addEventListener('keydown',function(e){if(e.key!=='Escape')return;document.querySelectorAll('[data-menu-btn][aria-expanded="true"]').forEach(function(b){b.setAttribute('aria-expanded','false');var n=document.getElementById(b.getAttribute('aria-controls'));if(n)n.classList.remove('open');});});})();
 </script>
 </body>
 </html>
