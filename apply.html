@@ -32,7 +32,7 @@
 <style>
 :root{
   --bg:#070608; --bg2:#0d0a0c; --surface:#131013; --surface2:#1a1519;
-  --ink:#f5efe8; --muted:#bfae9f; --line:#2e272c; --accent:#ff8a2a; --accent-dark:#0a0705;
+  --ink:#f5efe8; --muted:#bfae9f; --line:#2e272c; --accent:#ff8a2a; --accent-dark:#0a0705; --faint:#9a7f66; --sun:#ff8a2a;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -68,9 +68,13 @@ section{padding:64px 0;border-bottom:1px solid var(--line)}
 .section-head{margin-bottom:30px}
 .section-head h2{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;line-height:1;margin:12px 0 14px;font-size:clamp(34px,5vw,56px)}
 .section-head p{color:var(--muted);font-size:16.5px;margin:0}
-footer{padding:44px 0 30px;color:var(--muted);font-size:14px;text-align:center}
-.footer-logo{display:flex;justify-content:center;line-height:0;margin-bottom:16px}
-.footer-logo img{height:150px;width:150px;object-fit:contain}
+footer{padding:52px 0 120px;background:#080302;color:var(--muted);font-size:14px;text-align:center}
+.foot-logo{width:190px;height:190px;background:#000;border:1px solid var(--line);padding:14px;margin:0 auto 22px;display:flex;align-items:center;justify-content:center}
+.foot-logo img{width:100%;height:100%;object-fit:contain}
+.foot-grid{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:26px}
+.foot-meta{color:var(--faint);font-size:13px;max-width:520px;text-align:center;margin:0 auto;line-height:1.65}
+.foot-meta strong{color:var(--ink)}
+.foot-meta a{color:var(--sun)}
 .footer-event{font-family:"Anton",sans-serif;font-weight:400;text-transform:uppercase;font-size:19px;color:var(--ink);letter-spacing:.04em;line-height:1.35}
 .footer-nav{display:flex;gap:6px;flex-wrap:wrap;margin:18px 0}
 .footer-nav a{text-decoration:none;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;padding:8px 10px;color:var(--ink)}
@@ -225,10 +229,14 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-
 
 <footer>
   <div class="wrap">
-    <span class="footer-logo"><img src="img/futuristic-femmes-logo-transparent.png" alt="Futuristic Femmes official logo" width="2994" height="1811" loading="lazy" decoding="async"></span>
-    <p>Futuristic Femmes Stage · An Official SXSW Stage<br />
-    Founded and curated by Tavia MD.<br />
-    Marketing and co-curation by RockLan One Marketing Agency.</p>
+    <div class="foot-logo"><img src="img/futuristic-femmes-logo-transparent.png" alt="Futuristic Femmes logo, Futuristic Femmes logo with OFFICIAL 2027 SXSW STAGE lettering" width="2994" height="1811" loading="lazy" decoding="async"></div>
+    <div class="foot-grid">
+      <div class="foot-meta">
+        Futuristic Femmes Stage · An Official SXSW Stage<br />
+        Founded and curated by Tavia MD.<br />
+        Marketing and co-curation by RockLan One Marketing Agency.
+      </div>
+    </div>
   </div>
 </footer>
 
